@@ -127,6 +127,39 @@
     "notes": ""
   },
   {
+    "id": "job-1780925368053-igfito",
+    "status": "pending",
+    "score": 88,
+    "title": "Sr. System Analyst – GM Defense IT",
+    "company": "General Motors",
+    "location": "Warren, MI",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-06",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/sr-system-analyst-%E2%80%93-gm-defense-it-at-general-motors-4424986691?position=46&pageNum=0&refId=Hd80ynjFM6VUFQFhjABAmQ%3D%3D&trackingId=woaJpp%2BE7CWFaG1epmkaAw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "DoD aviation software programs, $10M annual contracts - directly aligns with GM Defense military mobility focus",
+      "STIG/ATO compliance (biennial Authority to Operate certifications) - matches government defense program requirements",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping - demonstrates requirement gathering and solution design skills",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - shows experience with enterprise systems and cross-functional stakeholder management"
+    ],
+    "gaps": [
+      "Bachelor's degree requirement not explicitly mentioned in resume",
+      "No direct SAP experience highlighted",
+      "Limited manufacturing or automotive industry background",
+      "No specific supply chain systems experience mentioned"
+    ],
+    "emailSubject": "DoD Systems Analyst with Secret Clearance - GM Defense Sr. System Analyst Role",
+    "emailBody": "Dear GM Defense Hiring Manager,\n\nI'm writing to express my strong interest in the Sr. System Analyst position with GM Defense IT. With over 10 years of systems analysis experience and an active Secret Security Clearance, I bring the exact combination of technical expertise and government compliance knowledge that GM Defense requires for secure, scalable military solutions.\n\nIn my current role as Lead Systems Analyst at Lexes Associates, I manage DoD aviation software programs worth $10M annually, handling everything from quarterly release planning to STIG/ATO compliance for biennial Authority to Operate certifications. This experience directly translates to GM Defense's need for solutions that meet both GM standards and government defense program requirements. My background includes extensive requirement gathering, feasibility assessments, and stakeholder alignment across complex defense initiatives.\n\nMy enterprise systems experience at NYS ITS, where I led PeopleSoft implementations managing $500M+ vendor portfolios, demonstrates my ability to work across business and IT teams on large-scale transformations. I've consistently translated business needs into actionable technical solutions while building consensus among diverse stakeholder groups - exactly what this role demands for manufacturing, engineering, and supply chain initiatives.\n\nI'm particularly excited about GM Defense's mission to drive the future of military mobility through innovation. My combination of government compliance expertise, enterprise systems knowledge, and proven ability to mentor teams positions me well to contribute immediately to your cross-functional initiatives.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-08T13:29:28.053Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804190931-3lnec6",
     "status": "pending",
     "score": 85,
@@ -738,6 +771,72 @@
     "notes": ""
   },
   {
+    "id": "job-1780925341328-halgor",
+    "status": "pending",
+    "score": 85,
+    "title": "Business System Analyst",
+    "company": "Gazelle Global",
+    "location": "West Des Moines, IA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-08",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/business-system-analyst-at-gazelle-global-4421922655?position=54&pageNum=0&refId=Hd80ynjFM6VUFQFhjABAmQ%3D%3D&trackingId=GO4t7xXhf5CnXOWdTEghdQ%3D%3D",
+    "contact": {
+      "name": "Fahima",
+      "email": "fahima@gazellegc.com"
+    },
+    "topMatches": [
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "400+ UAT scenarios/year - Coordinate User Acceptance Testing (UAT) and defect resolution",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership",
+      "Enterprise financial platforms, billions in annual transactions"
+    ],
+    "gaps": [
+      "Insurance domain knowledge (policy, billing, claims, reinsurance)",
+      "Power BI or Tableau reporting tools experience",
+      "Formal accounting principles background",
+      "Actuarial systems experience"
+    ],
+    "emailSubject": "Experienced BSA - Insurance Actuarial IT Role at Gazelle Global",
+    "emailBody": "Hi Fahima,\n\nI'm reaching out regarding the Business Systems Analyst (Actuarial IT) position at Gazelle Global. With 10+ years of experience as a Senior Business Systems Analyst, I have a strong foundation in the core competencies you're seeking.\n\nMy background includes extensive work with enterprise financial platforms handling billions in annual transactions at NYS ITS, where I led PeopleSoft implementations and managed complex stakeholder requirements. Currently at Lexes Associates, I coordinate 400+ UAT scenarios annually and manage quarterly release planning for $10M DoD contracts. My technical skills align well with your needs - SQL, Agile methodologies, requirements documentation, and cross-functional team leadership.\n\nWhile my experience spans government and defense sectors rather than insurance specifically, the core business analysis competencies translate directly. I excel at translating business needs into functional specifications, facilitating stakeholder workshops, and driving process improvements in complex regulatory environments. My Secret clearance demonstrates my ability to work in highly regulated industries with stringent compliance requirements.\n\nI'm excited about the opportunity to bring my analytical skills and technical expertise to support actuarial and accounting initiatives in the insurance sector. I'd welcome the chance to discuss how my experience can contribute to your team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-08T13:29:01.328Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780925384384-t0ajbd",
+    "status": "pending",
+    "score": 85,
+    "title": "IT - Digital Platform Ops - Sr Business Systems Analyst - Digital",
+    "company": "Golden 1 Credit Union",
+    "location": "Sacramento, CA (Remote in CA only)",
+    "type": "Full-time",
+    "salary": "$102,000 - $110,000 annually",
+    "posted": "2026-06-04",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/it-digital-platform-ops-sr-business-systems-analyst-digital-remote-in-ca-only-at-golden-1-credit-union-4414281729?position=42&pageNum=0&refId=Hd80ynjFM6VUFQFhjABAmQ%3D%3D&trackingId=cbyJmP6sWMUxrIHEzIpamA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - Enterprise financial platforms experience",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows) - Direct match to documentation requirements",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership - Agile practices and stakeholder management",
+      "Mentored junior analysts; maintained SharePoint testing library - Training/mentoring experience matches 10% role requirement"
+    ],
+    "gaps": [
+      "Credit Union industry experience",
+      "Digital banking platform specific knowledge",
+      "Product owner collaboration experience",
+      "User story creation with acceptance criteria"
+    ],
+    "emailSubject": "Senior BSA - 10+ Years Enterprise Financial Systems & Agile Leadership",
+    "emailBody": "Dear Golden 1 Credit Union Hiring Manager,\n\nI'm writing to express my strong interest in the Senior Business Systems Analyst - Digital position. With over 10 years of experience in enterprise systems analysis and an active Secret clearance, I bring proven expertise in translating complex business requirements into scalable software solutions.\n\nMy background aligns well with your needs. At NYS ITS, I led enterprise financial platform implementations managing billions in annual transactions, including PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio. I excel at creating comprehensive documentation (BRDs, FRDs, process flows) using Visio and have extensive experience with Agile SDLC practices and cross-functional team leadership.\n\nCurrently at Lexes Associates, I manage $10M DoD aviation software programs, defining quarterly releases and conducting feasibility assessments. I've mentored junior analysts and built 220+ automated regression test scripts, demonstrating the operational support and training capabilities your role requires. My SQL expertise and experience with enterprise integrations would translate well to credit union digital platforms.\n\nI'm excited about the opportunity to leverage my analytical skills and financial systems background to enhance Golden 1's digital banking solutions. I'd welcome the chance to discuss how my enterprise software experience and stakeholder management skills can contribute to your digital platform delivery team.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-08T13:29:44.384Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804263424-buqu0j",
     "status": "pending",
     "score": 82,
@@ -931,6 +1030,38 @@
     "emailSubject": "Senior BA - Data & Analytics: 10+ Years DoD/Enterprise Experience + Active Secret Clearance",
     "emailBody": "Dear Planet Group Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Analyst - Data & Analytics position. With over 10 years of business analysis experience and active Secret Security Clearance, I bring a proven track record of delivering enterprise-scale data and analytics solutions.\n\nCurrently serving as Lead Systems Analyst at Lexes Associates, I manage $10M annual DoD aviation software contracts, defining quarterly releases and conducting feasibility assessments. My experience includes SQL-driven dashboard development, 400+ UAT scenarios annually, and working with cross-functional teams on complex technical requirements. Previously at NYS ITS, I led enterprise financial platform initiatives handling billions in annual transactions, including PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio.\n\nMy technical foundation in SQL, data analysis, and requirements documentation aligns well with your data governance and BI solution needs. I've consistently delivered BRDs, FRDs, and functional specifications while managing product backlogs and release planning. My experience in regulated environments (DoD STIG/ATO compliance) demonstrates my ability to work within strict governance frameworks, which translates well to pharmaceutical industry requirements.\n\nI'm excited about supporting enterprise data and AI initiatives and am immediately available for this 6-month contract with extension potential. I work Eastern Time hours and am ready to drive business value realization through analytics solutions.\n\nBest regards,\nSaleh Abuawad",
     "scrapedAt": "2026-06-08T01:40:17.308Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780925327991-xznhpl",
+    "status": "pending",
+    "score": 78,
+    "title": "Analyst IV Business Systems - Manhattan Active",
+    "company": "Ahold Delhaize USA",
+    "location": "Mauldin, SC",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-07",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/analyst-iv-business-systems-manhattan-active-at-ahold-delhaize-usa-4396578569?position=56&pageNum=0&refId=Hd80ynjFM6VUFQFhjABAmQ%3D%3D&trackingId=NnA6wbuP6c%2FD8%2FqdR09QOw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "SME for Fleet Scheduling System (10+ modules) - direct technical SME experience",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - mid to large-scale project leadership",
+      "Mentored junior analysts; maintained SharePoint testing library - coaching and mentoring experience",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows) - translating business needs into requirements"
+    ],
+    "gaps": [
+      "Manhattan Active WMS system experience",
+      "Warehouse Management Systems (WMS) specific knowledge",
+      "Retail/grocery industry experience"
+    ],
+    "emailSubject": "Senior Systems Analyst with DoD & Enterprise Experience - Manhattan Active WMS Role",
+    "emailBody": "Dear Ahold Delhaize USA Hiring Team,\n\nI'm reaching out regarding the Analyst IV Business Systems position for Manhattan Active WMS in Mauldin, SC. With 10+ years as a Senior Systems Analyst and active Secret clearance, I'm excited about bringing my technical leadership experience to support your omnichannel grocery operations.\n\nYour role's emphasis on technical SME leadership and mid-to-large project execution aligns perfectly with my background. At Lexes Associates, I serve as SME for a Fleet Scheduling System with 10+ modules, managing $10M DoD aviation contracts and leading quarterly releases. Previously at NYS ITS, I led the PeopleSoft Procure-to-Pay implementation for a $500M+ vendor portfolio, demonstrating my ability to translate complex business requirements into technical specifications while managing enterprise-scale systems processing billions in transactions.\n\nI'm particularly drawn to the mentoring aspect of this role, having successfully coached junior analysts and built comprehensive testing frameworks (220+ automated regression scripts). My experience with BRD/FRD development, stakeholder consensus building, and cross-functional team leadership would translate well to supporting Ahold Delhaize's brand portfolio. While new to Manhattan Active specifically, my proven ability to quickly master complex enterprise systems and drive operational improvements positions me well for this challenge.\n\nI'm authorized to work in the US and open to the hybrid schedule with Mauldin as a core location. I'd welcome the opportunity to discuss how my technical expertise and project leadership experience can contribute to your Solutions Delivery team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-08T13:28:47.991Z",
     "notes": ""
   },
   {
@@ -1161,6 +1292,39 @@
     "emailSubject": "Senior Business Analyst - 10+ Years Requirements Analysis & Stakeholder Collaboration",
     "emailBody": "Dear Vestmark Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Analyst position for the VestmarkONE application. With over 10 years of experience bridging business stakeholders and engineering teams, I've consistently delivered complex requirements analysis and solution design across enterprise-level platforms.\n\nIn my current role as Lead Systems Analyst at Lexes Associates, I manage $10M DoD aviation software programs, conducting feasibility assessments and translating business needs into technical specifications using tools like Balsamiq for requirement prototyping. I've developed 400+ UAT scenarios annually and maintain deep expertise in SQL-driven analysis. Previously at NYS ITS, I led enterprise financial platform implementations handling billions in annual transactions, including complex PeopleSoft Procure-to-Pay onboarding for $500M+ vendor portfolios.\n\nMy experience creating BRDs, FRDs, and functional specifications, combined with proven stakeholder consensus-building and cross-functional team leadership, directly aligns with your need for someone who can facilitate requirements sessions and support product roadmap decisions. I excel at conducting impact assessments and ensuring delivered solutions meet business objectives.\n\nWhile I'm eager to apply my requirements analysis expertise to the financial services domain, I'm particularly drawn to Vestmark's collaborative culture and the opportunity to support multiple engineering teams on a sophisticated platform like VestmarkONE.\n\nI'd welcome the opportunity to discuss how my analytical mindset and proven track record can contribute to Vestmark's continued success.\n\nBest regards,\nSaleh Abuawad",
     "scrapedAt": "2026-06-08T01:41:14.269Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780925299267-k9b12x",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior IT Systems Analyst - Radiant",
+    "company": "Ardent Health",
+    "location": "Brentwood, TN",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-02",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-it-systems-analyst-radiant-at-ardent-health-4385316275?position=57&pageNum=0&refId=stmk6%2BekZSzWz0lYOuc09Q%3D%3D&trackingId=32v3vrtookTIu56ieIyHAA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst with DoD aviation software programs and enterprise platforms",
+      "SQL data analysis expertise with Oracle databases and dashboard development",
+      "Led testing efforts with 400+ UAT scenarios/year and 220+ automated regression test scripts",
+      "Mentored junior analysts and cross-functional team leadership experience"
+    ],
+    "gaps": [
+      "Epic Radiant Certification (current released version)",
+      "Healthcare/radiology environment experience",
+      "Clinical informatics background",
+      "Regulatory reporting in healthcare"
+    ],
+    "emailSubject": "Senior Systems Analyst - Healthcare Systems Transition from DoD",
+    "emailBody": "Dear Ardent Health Hiring Team,\n\nI'm writing to express my strong interest in the Senior IT Systems Analyst - Radiant position. With over 10 years as a Senior Systems Analyst managing complex enterprise applications, I'm excited to transition my technical expertise from defense contracting to healthcare systems.\n\nMy experience aligns well with your core requirements. I've led comprehensive testing initiatives including 400+ UAT scenarios annually and built 220+ automated regression scripts. My SQL expertise with Oracle databases and dashboard development directly supports the data analysis and reporting aspects of radiology systems. Additionally, I've successfully managed application upgrades, analyzed release notes for impact assessment, and translated business requirements into technical solutions across multi-million dollar DoD aviation programs.\n\nWhile I'm new to healthcare IT, my proven ability to quickly master complex technical domains - evidenced by my recent Google AI certification and expertise across diverse technology stacks (.NET Core, React, Angular) - positions me well to pursue Epic Radiant certification. My experience with regulatory compliance through STIG/ATO certifications in defense environments provides a strong foundation for healthcare regulatory requirements.\n\nI'm particularly drawn to Ardent's mission of making healthcare more accessible and would welcome the opportunity to contribute my analytical skills and technical leadership to your radiology systems. I'm prepared to relocate to the Brentwood area and am available for immediate discussion.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-08T13:28:19.267Z",
     "notes": ""
   },
   {
