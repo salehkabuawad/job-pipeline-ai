@@ -17,3 +17,10 @@
 - Missing salary on some jobs
 - Resume not tailored
 - LinkedIn uploads generic resume
+
+## Next Session
+
+- Build resume-tailor.js
+- Generate GM_Defense.md
+- Validate content quality
+- Convert to DOCX later
