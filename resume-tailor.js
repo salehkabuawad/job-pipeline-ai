@@ -76,7 +76,16 @@ You MAY NOT:
 
 If information is not present in the resume, do not add it.
 
-Return ONLY a complete markdown resume.
+Before returning the resume, perform a self-audit:
+
+1. Review every certification mentioned.
+2. Review every employer mentioned.
+3. Review every degree mentioned.
+4. Review every technology, platform, framework, software product, and tool mentioned.
+
+Remove anything that does not explicitly appear in the source resume.
+
+Return ONLY the final corrected markdown resume.
 
 No explanations.
 No commentary.
