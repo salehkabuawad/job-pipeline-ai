@@ -188,7 +188,11 @@ Respond ONLY with a valid JSON object. No markdown, no backticks.
   }
 }
 
-async function scoreAndTailorWithRetry(job, maxAttempts = 3) {
+async function scoreAndTailorWithRetry(
+  job,
+  metrics,
+  maxAttempts = 3
+) {
   let lastError;
 
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
@@ -208,7 +212,8 @@ async function scoreAndTailorWithRetry(job, maxAttempts = 3) {
       );
 
       if (attempt < maxAttempts) {
-        await sleep(2000);
+       metrics.claudeRetries++;   
+       await sleep(2000);
       }
     }
   }
@@ -238,7 +243,11 @@ const metrics = {
   jobsAfterFiltering: newJobs.length,
   jobsIncluded: 0,
   jobsSkipped: 0,
-  averageScore: 0
+  averageScore: 0,
+
+  claudeRetries: 0,
+  validationFailures: 0,
+  claudeFailures: 0
 };
 
   for (let i = 0; i < newJobs.length; i++) {
@@ -274,11 +283,20 @@ const metrics = {
         scrapedAt: new Date().toISOString(),
         notes: ""
       });
-}  catch (err) {
-    console.log(
-      "  Claude validation/scoring error: " +
-      err.message
-     );
+
+} catch (err) {
+  metrics.claudeFailures++;
+
+  if (
+    err.message.includes("validation")
+  ) {
+    metrics.validationFailures++;
+  }
+
+  console.log(
+    "  Claude validation/scoring error: " +
+    err.message
+  );
 }
     if (i < newJobs.length - 1) await sleep(2000);
   }
