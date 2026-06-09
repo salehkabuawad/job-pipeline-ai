@@ -1,31 +1,25 @@
 require("dotenv").config();
 
 const fs = require("fs");
-const mammoth = require("mammoth");
 
-const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
+const {
+  extractResume,
+  loadTextFile
+} = require("./lib/resume-reader");
 
-async function extractResume(path) {
-  const result = await mammoth.extractRawText({
-    path: path
-  });
+const {
+  callClaude
+} = require("./lib/claude-client");
 
-  return result.value;
-}
-
-function loadJobDescription(path) {
-  return fs.readFileSync(path, "utf8");
-}
-
-async function generateTailoredResume(resumeText, jobText) {
+async function generateTailoredResume(
+  resumeText,
+  jobText
+) {
   const prompt = `
 You are an expert resume writer and ATS optimization specialist.
 
 Your task is to tailor an existing resume to a specific job description.
 
-RULES:
-
-You MAY:
 IMPORTANT TAILORING GUIDELINES:
 
 Preserve the candidate's professional identity.
@@ -63,6 +57,8 @@ Preserve the candidate's Department of Defense and enterprise systems background
 
 The goal is to improve ATS alignment without changing the candidate's actual career narrative.
 
+You MAY:
+
 - Reorder content
 - Rewrite professional summaries
 - Reorganize skills
@@ -70,6 +66,7 @@ The goal is to improve ATS alignment without changing the candidate's actual car
 - Improve ATS keyword alignment
 
 You MAY NOT:
+
 - Invent employers
 - Invent certifications
 - Invent degrees
@@ -98,39 +95,15 @@ JOB DESCRIPTION
 ${jobText}
 `;
 
-  const res = await fetch("https://api.anthropic.com/v1/messages", {
-    method: "POST",
-    headers: {
-      "x-api-key": ANTHROPIC_KEY,
-      "anthropic-version": "2023-06-01",
-      "content-type": "application/json"
-    },
-    body: JSON.stringify({
-      model: "claude-sonnet-4-20250514",
-      max_tokens: 4000,
-      messages: [
-        {
-          role: "user",
-          content: prompt
-        }
-      ]
-    })
-  });
-
-  if (!res.ok) {
-    const errorText = await res.text();
-    throw new Error(
-      `Claude API Error ${res.status}: ${errorText}`
-    );
-  }
-
-  const data = await res.json();
-
-  return data.content?.[0]?.text || "";
+  return await callClaude(prompt);
 }
 
-async function saveResume(outputPath, content) {
-  fs.writeFileSync(outputPath, content, "utf8");
+function saveResume(outputPath, content) {
+  fs.writeFileSync(
+    outputPath,
+    content,
+    "utf8"
+  );
 }
 
 async function main() {
@@ -144,7 +117,7 @@ async function main() {
     `Resume loaded: ${resumeText.length} characters`
   );
 
-  const jobText = loadJobDescription(
+  const jobText = loadTextFile(
     "jobs/Synechron_Senior_Business_Analyst.txt"
   );
 
@@ -152,19 +125,27 @@ async function main() {
     `Job loaded: ${jobText.length} characters`
   );
 
-  console.log("\nGenerating tailored resume via Claude...\n");
-
-  const tailoredResume = await generateTailoredResume(
-    resumeText,
-    jobText
+  console.log(
+    "\nGenerating tailored resume via Claude...\n"
   );
+
+  const tailoredResume =
+    await generateTailoredResume(
+      resumeText,
+      jobText
+    );
 
   const outputPath =
     "output/resumes/Synechron_Senior_Business_Analyst.md";
 
-  await saveResume(outputPath, tailoredResume);
+  saveResume(
+    outputPath,
+    tailoredResume
+  );
 
-  console.log(`Resume saved: ${outputPath}`);
+  console.log(
+    `Resume saved: ${outputPath}`
+  );
 
   console.log("\n=== Complete ===\n");
 }
