@@ -11,6 +11,7 @@ const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
 const OUTPUT_DIR = process.env.OUTPUT_DIR || "./output";
 const SEEN_FILE = path.join(OUTPUT_DIR, "seen-jobs.json");
 const RESULTS_FILE = path.join(OUTPUT_DIR, "pipeline-results.json");
+const METRICS_FILE = path.join(OUTPUT_DIR, "pipeline-metrics.json");
 
 const RESUME_SUMMARY = `
 Saleh Abuawad — Senior Systems Analyst / Senior Business Systems Analyst
@@ -231,13 +232,28 @@ async function main() {
   console.log("\nScoring " + newJobs.length + " jobs via Claude...");
   const dashboardJobs = [];
 
+const metrics = {
+  runDate: new Date().toISOString(),
+  jobsScraped: rawJobs.length,
+  jobsAfterFiltering: newJobs.length,
+  jobsIncluded: 0,
+  jobsSkipped: 0,
+  averageScore: 0
+};
+
   for (let i = 0; i < newJobs.length; i++) {
     const job = newJobs[i];
     console.log("[" + (i+1) + "/" + newJobs.length + "] " + (job.title || "Unknown") + " @ " + (job.companyName || "Unknown"));
     try {
       const scored = await scoreAndTailorWithRetry(job);
-      if (!scored.include) { console.log("  Score " + scored.score + "% - skipping"); continue; }
+  
+    if (!scored.include) {
+      metrics.jobsSkipped++;
+      console.log("  Score " + scored.score + "% - skipping");
+      continue;
+    }
       console.log("  Score " + scored.score + "% - included");
+      metrics.jobsIncluded++;
       dashboardJobs.push({
         id: "job-" + Date.now() + "-" + Math.random().toString(36).substr(2,6),
         status: "pending",
@@ -266,9 +282,19 @@ async function main() {
 }
     if (i < newJobs.length - 1) await sleep(2000);
   }
-
+    if (dashboardJobs.length > 0) {
+      metrics.averageScore =
+        dashboardJobs.reduce((sum, job) => sum + job.score, 0) /
+        dashboardJobs.length;
+    }
   const allResults = [...existingResults, ...dashboardJobs].sort((a,b) => b.score - a.score).slice(0, 200);
   saveResults(allResults);
+  fs.writeFileSync(
+  METRICS_FILE,
+  JSON.stringify(metrics, null, 2)
+);
+
+console.log("Saved metrics to " + METRICS_FILE);
   saveSeen([...seenIds, ...newIds]);
 
   console.log("\n=== Complete ===");

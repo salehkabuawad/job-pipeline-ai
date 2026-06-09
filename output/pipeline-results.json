@@ -221,6 +221,38 @@
     "notes": ""
   },
   {
+    "id": "job-1781014722180-kdef39",
+    "status": "pending",
+    "score": 88,
+    "title": "Remote System/Business Analyst w exp in PeopleSoft and ServiceNow",
+    "company": "Crossfire Consulting",
+    "location": "New York City Metropolitan Area",
+    "type": "Contract",
+    "salary": null,
+    "posted": "2026-06-08",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/remote-system-business-analyst-w-exp-in-peoplesoft-and-servicenow-at-crossfire-consulting-4425295537?position=39&pageNum=0&refId=Rh3tJk4PAfwPJx9ZF1h%2B%2Fw%3D%3D&trackingId=RO%2FzE7o0zE0Cb%2BWbpRo1zA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "ServiceNow-PeopleSoft integration",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership",
+      "Enterprise financial platforms, billions in annual transactions"
+    ],
+    "gaps": [
+      "Beeline Vendor Management System experience",
+      "Power BI/Tableau dashboard experience",
+      "CapEx/OpEx and cloud billing models knowledge"
+    ],
+    "emailSubject": "PeopleSoft/ServiceNow Systems Analyst - 10+ Years Experience with Procurement & Financial Systems",
+    "emailBody": "Dear Crossfire Consulting Hiring Team,\n\nI am writing to express my strong interest in the Remote System/Business Analyst position. With over 10 years of systems analysis experience and direct expertise in both PeopleSoft and ServiceNow, I believe I am an excellent match for your procurement and financial analysis requirements.\n\nIn my previous role as Senior Business Systems Analyst at NYS ITS, I led the PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio, managing enterprise financial platforms processing billions in annual transactions. I have hands-on experience with ServiceNow-PeopleSoft integration and have built stakeholder consensus across cross-functional teams. My technical skills include advanced SQL for data analysis and experience creating automated testing frameworks—directly applicable to your budget tracking and variance analysis needs.\n\nCurrently serving as Lead Systems Analyst at Lexes Associates with an active Secret Security Clearance, I manage $10M annual DoD contracts and excel at feasibility assessments, requirement prototyping, and stakeholder communication. My experience spans both government and enterprise environments, giving me unique insight into procurement compliance and budget management processes.\n\nI would welcome the opportunity to discuss how my PeopleSoft procurement expertise, ServiceNow integration experience, and financial systems background can contribute to your IT Cyber Security Division's success. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T14:18:42.180Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804190931-3lnec6",
     "status": "pending",
     "score": 85,
@@ -1482,6 +1514,39 @@
     "notes": ""
   },
   {
+    "id": "job-1781014710288-p86ne0",
+    "status": "pending",
+    "score": 78,
+    "title": "Senior Systems Analyst",
+    "company": "Apogee Global RMS",
+    "location": "Baltimore, MD",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-03",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-systems-analyst-at-apogee-global-rms-4422999931?position=1&pageNum=0&refId=Rh3tJk4PAfwPJx9ZF1h%2B%2Fw%3D%3D&trackingId=qaD19M%2FbnBudkSCitQl1cg%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "SQL-driven dashboards, 400+ UAT scenarios/year",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership"
+    ],
+    "gaps": [
+      "Tableau/Power BI dashboard development experience",
+      "PostgreSQL database experience",
+      "Healthcare/Medicaid domain knowledge",
+      "EDI transaction sets (834, 820, 999) experience"
+    ],
+    "emailSubject": "Senior Systems Analyst - 10+ Years SQL/Analytics Experience + Active Secret Clearance",
+    "emailBody": "Dear Apogee Global RMS Hiring Team,\n\nI'm writing to express my strong interest in the Senior Systems Analyst position supporting your healthcare and government technology initiative. With over 10 years of systems analysis experience and an active Secret security clearance, I bring the data-driven expertise and government sector background that aligns well with your requirements.\n\nIn my current role as Lead Systems Analyst at Lexes Associates, I've developed extensive SQL expertise creating dashboards and managing 400+ UAT scenarios annually for DoD aviation programs worth $10M. My experience spans complex data analysis, requirement gathering, and stakeholder collaboration across both government (DoD) and enterprise environments. At NYS ITS, I led PeopleSoft implementations handling billions in annual transactions, built 220+ automated test scripts, and translated business requirements into technical solutions.\n\nWhile my background is primarily in government/defense and financial systems rather than healthcare, my core competencies in SQL development, data analysis, requirement translation, and compliance-focused environments directly transfer to your Medicaid and healthcare reporting needs. I'm particularly drawn to the complex operational reporting and data validation aspects of this role, which mirror my experience with STIG compliance and enterprise data reconciliation.\n\nI'd welcome the opportunity to discuss how my analytical expertise, government clearance, and proven track record in data-driven environments can contribute to your healthcare technology initiatives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T14:18:30.288Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804220207-yly2ez",
     "status": "pending",
     "score": 75,
@@ -2035,6 +2100,71 @@
     "emailSubject": "Senior BSA with 10+ Years DoD/Enterprise Experience - Scientific Systems Role",
     "emailBody": "Dear Zifo Hiring Team,\n\nI'm writing to express my strong interest in the Senior Scientific Business Systems Analyst position in Boston. With over 10 years as a Senior BSA leading complex enterprise initiatives, I bring proven expertise in requirements gathering, stakeholder management, and systems analysis that directly aligns with your R&D transformation needs.\n\nMy experience spans high-stakes environments including $10M DoD aviation programs and enterprise financial platforms processing billions in transactions. I've successfully led business process analysis, developed comprehensive FRDs/BRDs, facilitated stakeholder workshops, and managed vendor evaluations - core competencies essential for your scientific informatics projects. My track record includes leading complex system migrations, building stakeholder consensus across diverse teams, and delivering 400+ UAT scenarios annually while maintaining strict compliance standards.\n\nWhile my background centers on DoD and government systems, I'm excited to apply my analytical rigor and process excellence to life sciences R&D challenges. My experience with regulated environments, data integrity requirements, and complex stakeholder ecosystems provides a strong foundation for transitioning into GxP and scientific informatics work. I'm particularly drawn to Zifo's focus on transforming research efficiency through technology enablement.\n\nI'd welcome the opportunity to discuss how my systems analysis expertise and consulting approach can contribute to Zifo's scientific innovation initiatives. Thank you for considering my application, and I look forward to hearing from you.\n\nBest regards,\nSaleh Abuawad",
     "scrapedAt": "2026-06-09T13:08:06.901Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781014683763-ijjp5c",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior IT Systems Analyst - Hospital Billing Claims",
+    "company": "Ardent Health",
+    "location": "Brentwood, TN",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-02",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-it-systems-analyst-hospital-billing-claims-at-ardent-health-4375680040?position=60&pageNum=0&refId=Rh3tJk4PAfwPJx9ZF1h%2B%2Fw%3D%3D&trackingId=%2BHnDDWKOOy5JRPgx53wHWw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst with enterprise platform expertise",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - complex financial system experience",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows) - application workflow analysis",
+      "220+ automated regression test scripts - comprehensive testing leadership experience"
+    ],
+    "gaps": [
+      "Epic Resolute Claims and Remittance Administration certification",
+      "Healthcare industry experience",
+      "Epic Slicer Dicer and Reporting Workbench experience",
+      "Healthcare regulatory reporting knowledge"
+    ],
+    "emailSubject": "Senior Systems Analyst with 10+ Years Enterprise Platform Experience - Epic Hospital Billing Role",
+    "emailBody": "Dear Ardent Health Hiring Team,\n\nI'm writing to express my strong interest in the Senior IT Systems Analyst position for Hospital Billing Claims. With over 10 years as a Senior Systems Analyst and active Secret clearance, I bring deep expertise in enterprise platform analysis, workflow optimization, and complex financial system implementations that directly align with your Epic Revenue Cycle needs.\n\nIn my current role at Lexes Associates, I lead systems analysis for $10M DoD aviation programs, managing quarterly releases, feasibility assessments, and comprehensive UAT scenarios. Previously at NYS ITS, I successfully led PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio, managing billions in annual transactions. My experience developing BRDs, FRDs, process flows, and maintaining 220+ automated regression test scripts demonstrates the analytical rigor and testing leadership essential for Epic Hospital Billing Claims management.\n\nWhile I'm eager to transition my enterprise platform expertise to healthcare, I understand the importance of Epic certification and am prepared to pursue Resolute Claims and Remittance Administration certification immediately upon joining Ardent Health. My proven track record of translating complex business requirements into technical solutions, combined with experience mentoring analysts and managing stakeholder consensus, positions me well to contribute to your revenue cycle optimization goals.\n\nI'd welcome the opportunity to discuss how my systems analysis expertise can support Ardent Health's mission of making healthcare better and more accessible. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T14:18:03.763Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781014695156-euo780",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior Computer Analyst",
+    "company": "Resource Management Concepts, Inc.",
+    "location": "Port Hueneme, CA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-computer-analyst-at-resource-management-concepts-inc-4425809992?position=49&pageNum=0&refId=Rh3tJk4PAfwPJx9ZF1h%2B%2Fw%3D%3D&trackingId=HqT6lwURQ82skVYwQoOFsA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "DoD aviation software programs, $10M annual contracts",
+      "STIG/ATO compliance (biennial Authority to Operate certifications)",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping",
+      "SQL-driven dashboards, 400+ UAT scenarios/year"
+    ],
+    "gaps": [
+      "Active Top Secret Clearance (currently Secret)",
+      "IAT Level II certification (DoD 8570/8140 compliant)",
+      "Master's degree in Engineering (has MSIS)"
+    ],
+    "emailSubject": "Senior Computer Analyst - DoD Systems Engineering Experience",
+    "emailBody": "Dear RMC Hiring Team,\n\nI am writing to express my strong interest in the Senior Computer Analyst position at NSWC Port Hueneme. With 10+ years of systems analysis experience and a proven track record supporting DoD aviation programs worth $10M annually, I am excited about the opportunity to contribute to mission-critical Navy systems.\n\nIn my current role as Lead Systems Analyst at Lexes Associates, I have developed expertise directly relevant to your requirements. I manage STIG/ATO compliance for biennial Authority to Operate certifications, conduct feasibility assessments and LOE analysis, and oversee 400+ UAT scenarios annually. My experience translating requirements into technical solutions, combined with my role as SME for complex Fleet Scheduling Systems, aligns well with your need for systems engineering and lifecycle support.\n\nI currently hold an active Secret clearance and understand the process for upgrading to Top Secret. My MSIS from Albany provides a strong technical foundation, and I am committed to obtaining IAT Level II certification upon selection. My background includes extensive work with DoD compliance requirements, technical documentation, and cross-functional team collaboration in classified environments.\n\nI would welcome the opportunity to discuss how my DoD systems experience and analytical expertise can contribute to RMC's mission at Port Hueneme. Thank you for your consideration, and I look forward to hearing from you.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T14:18:15.156Z",
     "notes": ""
   },
   {
