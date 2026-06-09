@@ -1,0 +1,162 @@
+
+===== RESUME TEXT =====
+
+SALEH ABUAWAD
+
+(718) 781-0187  •  Saleh.k.abuawad@gmail.com  •  Active Secret Security Clearance  •  Google Certified AI Professional
+
+MSIS – University at Albany, SUNY  •  English | Spanish | Arabic
+
+PROFESSIONAL SUMMARY
+
+
+
+Senior Business Systems Analyst with 10+ years leading complex technology solutions across Department of Defense aviation software ($10M annual contracts) and New York State enterprise financial platforms. Proven track record of managing the full project lifecycle from requirements gathering through post-deployment support, influencing stakeholders and building consensus across cross-functional teams, and ensuring compliance with regulatory requirements including STIG/ATO, SDLC governance, and federal IT standards. Subject matter expert in PeopleSoft, Oracle, and ServiceNow ecosystems with a demonstrated ability to translate complex business processes into scalable system solutions that align with strategic business objectives.
+
+
+
+CORE COMPETENCIES
+
+
+
+•  Requirements Gathering & Translation
+
+•  Business Process Analysis & Modeling
+
+•  Full SDLC & Agile Methodologies
+
+•  Feasibility Studies & LOE Analysis
+
+•  Stakeholder Influence & Consensus Building
+
+•  System Enhancement Prioritization
+
+•  Regulatory Compliance (STIG / ATO / SDLC)
+
+•  UAT Strategy & Defect Management
+
+•  Cross-Functional Team Collaboration
+
+•  Subject Matter Expertise (SME)
+
+•  Mentoring & Knowledge Sharing
+
+•  Functional Specifications & BRD/FRD Authoring
+
+•  Cost/Benefit & Risk Assessment
+
+•  Business Process Modeling (Visio / Balsamiq)
+
+•  AI-Assisted Development & Automation
+
+
+
+PROFESSIONAL EXPERIENCE
+
+
+
+Senior Systems Analyst – FSS/eTIMS  |  Lexes Associates Inc.	January 2020 – May 2026
+
+Department of Defense Aviation Software Programs | $10M Annual Contract Portfolio
+
+Defined and prioritized system enhancements and defect resolutions for quarterly releases through structured YouTrack case review sessions, applying a strategic prioritization framework — Change Control Board mandates first, critical bug fixes second, and multi-customer enhancement requests third — across mission-critical DoD aviation software modules.
+
+Led requirements gathering sessions with DoD leadership and operational stakeholders, translating complex business objectives into functional specifications, system requirements, and implementation roadmaps aligned with strategic program goals.
+
+Conducted feasibility assessments and level-of-effort analyses for proposed system changes, evaluating developer capacity, scope complexity, and risk before commitments were made; developed Balsamiq prototypes to validate requirements and align stakeholder understanding prior to development — reducing rework and ensuring solution viability.
+
+Managed the full lifecycle of projects from requirements gathering through implementation and post-deployment support, coordinating quarterly release cycles, defect resolutions, onboarding materials, and milestone tracking across 10+ mission-critical modules.
+
+Ensured compliance with STIG security requirements and DoD SDLC governance standards, coordinating technical controls and documentation to support biennial Authority to Operate (ATO) certifications — maintaining continuous operational authorization across all contract delivery cycles.
+
+Served as Subject Matter Expert (SME) for a Fleet Scheduling System supporting aircraft maintenance, inventory management, logistics, parts tracking, and maintenance scheduling, providing insights and recommendations to DoD senior leadership.
+
+Act as primary liaison between software engineering teams (.NET Core, Node.js, React, Angular, Oracle) and business stakeholders, ensuring alignment of technology solutions with operational requirements and technical architecture standards.
+
+Defined and executed User Acceptance Testing (UAT) strategies, coordinating 400+ annual test scenarios to ensure system reliability, defect resolution, and performance compliance against business requirements.
+
+Leverage AI-assisted development tools including Claude Code, Cursor, and custom agent workflows to accelerate documentation, requirements analysis, and delivery activities — improving team throughput across the SDLC.
+
+
+
+Senior Business Systems Analyst  |  New York State – ITS Sector	October 2017 – January 2020
+
+Enterprise Financial Platforms | PeopleSoft Procure-to-Pay | Billions in Annual Transactions
+
+Led cross-functional systems and analytics initiatives supporting enterprise financial platforms; performed advanced SQL-based data analysis across multiple sources to identify trends, validate data integrity, and deliver actionable insights to senior management.
+
+Built stakeholder consensus for a complex enterprise platform migration from a legacy Avaya system to Verizon Virtual Contact Center (VCC) by demonstrating capabilities, addressing resistance directly, and converting skeptical users into advocates through hands-on capability walkthroughs — achieving full adoption with no forced escalation.
+
+Mentored and onboarded incoming analysts across General Ledger, Cash Management, Deal Management, and Treasury PeopleSoft modules; served as primary subject matter expert and knowledge resource for junior staff, and contributed to a collaborative SharePoint-based testing and documentation library used organization-wide for training and continuous knowledge transfer.
+
+Served as Project Lead for onboarding the Department of Taxation and Finance to the PeopleSoft Procure-to-Pay module, managing integration of a $500M+ vendor portfolio — leading requirements gathering, UAT, data migration validation, and post-go-live stabilization.
+
+Developed BRDs, FRDs, functional specifications, and process flows to translate complex business requirements into scalable system enhancements within Agile SDLC environments; produced business process models and use case diagrams using Visio for PeopleSoft module implementations.
+
+Built and implemented 220+ automated regression test scripts, ensuring system stability and data integrity during major PeopleSoft upgrades; conducted defect analysis, root cause identification, and reporting accuracy validation.
+
+Led integration between ServiceNow and PeopleSoft, enhancing incident management, system monitoring, and operational visibility across financial modules — managing cross-functional coordination with infrastructure, database, security, and desktop support teams.
+
+
+
+Business Systems Analyst / IT Project Manager  |  New York State – ITS Sector	September 2016 – October 2017
+
+Developed SQL-based reporting and analytics dashboards, delivering weekly operational performance insights to senior leadership; automated reporting processes using PowerShell, reducing manual effort by 15+ hours per week.
+
+Led implementation of Siebel CRM supporting the Vulnerable Persons Central Register, ensuring system functionality, stakeholder alignment, and compliance with operational requirements.
+
+Managed Oracle Cloud infrastructure and SaaS environments supporting 24/7 mission-critical operations with a $1.25M annual budget; coordinated cross-functional teams across infrastructure, database, security, and desktop support.
+
+
+
+Business Analyst / Technical Lead  |  New York State – ITS Sector	March 2013 – September 2016
+
+Designed enterprise Cisco network architecture and led implementation of Virtual Contact Center (VCC) technologies, improving call center performance and customer service metrics.
+
+Implemented SharePoint and Microsoft Flow workflow automation, improving internal approval processes; developed process documentation and technical guidance supporting enterprise system implementations.
+
+EDUCATION
+
+
+
+Master of Science in Information Science (MSIS)  —  Concentration: Information Systems & Technology	University at Albany, State University of New York
+
+TECHNICAL SKILLS
+
+
+
+Certifications
+
+Google Certified AI Professional  |  Active Secret Security Clearance
+
+AI & Agents
+
+Claude Code, Cursor, Model Context Protocol (MCP), Custom GPT, Prompt Engineering, Agent Workflows
+
+Data & Analytics
+
+SQL, Data Analysis, Data Validation, Dashboard Development, Reporting, Tableau
+
+Enterprise Apps
+
+PeopleSoft, Oracle, ServiceNow, Siebel CRM, SharePoint, YouTrack
+
+Process Modeling
+
+Visio (use case diagrams, swimlane workflows, process flows)  |  Balsamiq (requirement prototyping)
+
+Dev & Automation
+
+PowerShell, HTML, JavaScript, Sencha Ext JS, .NET Core, Node.js, React, Angular
+
+Infrastructure
+
+Oracle Cloud, SQL Server, Cisco Networking
+
+Languages
+
+English  |  Spanish  |  Arabic
+
+
+
+
