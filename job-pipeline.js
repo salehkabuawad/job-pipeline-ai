@@ -1,10 +1,17 @@
 require("dotenv").config();
 const fs = require("fs");
 const path = require("path");
-
 const {
   validateClaudeResponse
 } = require("./validators/job-score-validator");
+
+const {
+  loadSeen,
+  saveSeen,
+  loadResults,
+  saveResults,
+  saveJson
+} = require("./lib/storage");
 
 const APIFY_TOKEN = process.env.APIFY_TOKEN;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
@@ -47,27 +54,6 @@ const LINKEDIN_SEARCHES = [
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-function loadSeen() {
-  try { return JSON.parse(fs.readFileSync(SEEN_FILE, "utf8")); }
-  catch { return []; }
-}
-
-function saveSeen(ids) {
-  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
-  fs.writeFileSync(SEEN_FILE, JSON.stringify(ids.slice(-1000), null, 2));
-}
-
-function loadResults() {
-  try { return JSON.parse(fs.readFileSync(RESULTS_FILE, "utf8")); }
-  catch { return []; }
-}
-
-function saveResults(jobs) {
-  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
-  fs.writeFileSync(RESULTS_FILE, JSON.stringify(jobs, null, 2));
-  console.log("Saved " + jobs.length + " jobs to " + RESULTS_FILE);
-}
 
 async function scrapeLinkedIn() {
   console.log("Starting Apify LinkedIn scrape...");
@@ -223,8 +209,8 @@ async function scoreAndTailorWithRetry(
 
 async function main() {
   console.log("\n=== Sal Job Pipeline Starting ===\n");
-  const seenIds = loadSeen();
-  const existingResults = loadResults();
+const seenIds = loadSeen(SEEN_FILE);
+const existingResults = loadResults(RESULTS_FILE);
 
   const rawJobs = await scrapeLinkedIn();
   const { jobs: newJobs, newIds } = deduplicateAndFilter(rawJobs, seenIds);
@@ -305,15 +291,16 @@ const metrics = {
         dashboardJobs.reduce((sum, job) => sum + job.score, 0) /
         dashboardJobs.length;
     }
-  const allResults = [...existingResults, ...dashboardJobs].sort((a,b) => b.score - a.score).slice(0, 200);
-  saveResults(allResults);
-  fs.writeFileSync(
-  METRICS_FILE,
-  JSON.stringify(metrics, null, 2)
-);
+const allResults = [...existingResults, ...dashboardJobs]
+  .sort((a, b) => b.score - a.score)
+  .slice(0, 200);
+
+saveResults(RESULTS_FILE, allResults);
+
+saveJson(METRICS_FILE, metrics);
 
 console.log("Saved metrics to " + METRICS_FILE);
-  saveSeen([...seenIds, ...newIds]);
+saveSeen(SEEN_FILE, [...seenIds, ...newIds]);
 
   console.log("\n=== Complete ===");
   console.log("New matches: " + dashboardJobs.length);
