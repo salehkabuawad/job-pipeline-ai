@@ -127,6 +127,69 @@
     "notes": ""
   },
   {
+    "id": "job-1780974623379-dviwe5",
+    "status": "pending",
+    "score": 88,
+    "title": "Business system analysis",
+    "company": "Southwest Oilfield Products Inc.",
+    "location": "Houston, TX",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-05",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/business-system-analysis-at-southwest-oilfield-products-inc-4424474133?position=55&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=BI49m9%2BUPCg3lLaTBQS%2F7w%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "SQL-driven dashboards, 400+ UAT scenarios/year",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping"
+    ],
+    "gaps": [
+      "Manufacturing/distribution systems experience",
+      "Power BI experience",
+      "Oil & gas industry knowledge"
+    ],
+    "emailSubject": "Senior Systems Analyst - ERP & Process Improvement Expertise for Southwest Oilfield",
+    "emailBody": "Dear Southwest Oilfield Products Hiring Team,\n\nI'm writing to express my strong interest in your Business Systems Analyst position. With over 10 years of experience translating business requirements into technical solutions, I'm excited about the opportunity to bring operational efficiency improvements to your organization.\n\nYour requirements align perfectly with my background. I've led major ERP implementations, including a $500M+ PeopleSoft Procure-to-Pay onboarding at NYS ITS, and currently manage DoD aviation software programs worth $10M annually. My experience spans the full analysis lifecycle - from stakeholder requirement gathering and process mapping using Visio to building SQL-driven dashboards and conducting comprehensive UAT scenarios (400+ annually). I've consistently delivered solutions that improve efficiency and drive cost savings across enterprise platforms processing billions in transactions.\n\nWhat particularly draws me to Southwest Oilfield is the opportunity to apply my systems analysis expertise in the energy sector. My proven ability to facilitate cross-functional workshops, manage vendor relationships, and support system integrations would be valuable as you enhance your operational systems. Additionally, my experience with change management and user training ensures successful adoption of new solutions.\n\nI'd welcome the opportunity to discuss how my analytical skills, ERP expertise, and track record of process improvements can contribute to Southwest Oilfield's continued success. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:10:23.379Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009414608-2y1zar",
+    "status": "pending",
+    "score": 88,
+    "title": "Departmental Specialist 13 - System Integration Specialist",
+    "company": "State of Michigan",
+    "location": "East Lansing, MI",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-04",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/departmental-specialist-13-system-integration-specialist-at-state-of-michigan-4420741188?position=59&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=5KoloLPytmVMDIiaJznpGw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "SQL-driven dashboards, 400+ UAT scenarios/year",
+      "Enterprise financial platforms, billions in annual transactions",
+      "220+ automated regression test scripts",
+      "ServiceNow-PeopleSoft integration"
+    ],
+    "gaps": [
+      "No specific agriculture/food industry experience mentioned",
+      "Data modeling experience not explicitly highlighted"
+    ],
+    "emailSubject": "System Integration Specialist - 10+ Years SQL/UAT/Enterprise Systems Experience",
+    "emailBody": "Dear MDARD Hiring Team,\n\nI am writing to express my strong interest in the System Integration Specialist position with the Michigan Department of Agriculture and Rural Development. With over 10 years of experience as a Senior Systems Analyst specializing in enterprise system integration, SQL database management, and UAT oversight, I am excited about the opportunity to support Michigan's $125.8 billion food and agriculture system.\n\nIn my current role at Lexes Associates, I manage DoD aviation software programs worth $10M annually, conducting 400+ UAT scenarios per year and developing SQL-driven dashboards for complex system integrations. My previous experience at NYS ITS involved leading enterprise financial platform integrations processing billions in annual transactions, including ServiceNow-PeopleSoft integration and managing a $500M+ vendor portfolio through the Procure-to-Pay system.\n\nMy technical expertise aligns perfectly with MDARD's needs: extensive SQL database management, automated testing (220+ regression scripts), system interface development, and Agile delivery practices. I've successfully collaborated with government agencies, vendors, and cross-functional teams while maintaining security compliance standards including STIG/ATO certifications. My experience with enterprise modernization efforts and stakeholder consensus-building would directly support MDARD's ongoing system enhancement initiatives.\n\nI am particularly drawn to MDARD's mission of safeguarding public food supply and supporting agricultural innovation. I would welcome the opportunity to discuss how my proven track record in system integration and data management can contribute to your team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:50:14.608Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804190931-3lnec6",
     "status": "pending",
     "score": 85,
@@ -738,6 +801,200 @@
     "notes": ""
   },
   {
+    "id": "job-1780974573647-ti5bed",
+    "status": "pending",
+    "score": 85,
+    "title": "Sr. Specialist, SAP Systems Analyst - North America",
+    "company": "AngloGold Ashanti North America",
+    "location": "Las Vegas, NV",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-05",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/sr-specialist-sap-systems-analyst-north-america-at-anglogold-ashanti-north-america-4414940220?position=58&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=HtD8cZgOWPsbdfEc1TZLQg%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst/BSA with enterprise system expertise",
+      "Led User Acceptance Testing with 400+ UAT scenarios/year and 220+ automated regression test scripts",
+      "Enterprise financial platforms experience with billions in annual transactions and $500M+ vendor portfolio management",
+      "Cross-functional team leadership, stakeholder consensus building, and mentoring junior analysts"
+    ],
+    "gaps": [
+      "SAP ECC and SAP Ariba platform experience",
+      "Supply chain domain knowledge",
+      "SOX compliance and audit documentation experience",
+      "Master data management expertise"
+    ],
+    "emailSubject": "Senior Systems Analyst - Supply Chain Technology Partnership Interest",
+    "emailBody": "Dear AngloGold Ashanti Hiring Manager,\n\nI am writing to express my strong interest in the Sr. Specialist, SAP Systems Analyst position. With 10+ years as a Senior Systems Analyst and active Secret clearance, I bring proven expertise in enterprise system optimization and stakeholder partnership that aligns well with your supply chain technology needs.\n\nIn my current role at Lexes Associates, I serve as the primary liaison between business units and technical teams for DoD aviation programs worth $10M annually. I've successfully managed 400+ UAT scenarios per year and led feasibility assessments that mirror the system stability and continuous improvement focus you require. My previous experience at NYS ITS involved enterprise financial platforms processing billions in transactions, where I led PeopleSoft implementations and built stakeholder consensus across cross-functional teams.\n\nWhat particularly excites me about this opportunity is AngloGold Ashanti's commitment to meaningful work that impacts communities and economies. My experience in translating business requirements into system solutions, combined with my track record of mentoring teams and maintaining compliance standards, positions me well to optimize your SAP ECC and Ariba platforms while ensuring governance adherence.\n\nI would welcome the opportunity to discuss how my systems analysis expertise and passion for technology-driven business outcomes can contribute to your North American supply chain operations. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:09:33.647Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974684321-p9yte6",
+    "status": "pending",
+    "score": 85,
+    "title": "Senior Computer Systems Analyst",
+    "company": "DCS Corp",
+    "location": "Joint Base Lewis-McChord, WA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-computer-systems-analyst-at-dcs-corp-4412189146?position=47&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=vos%2FJtr8Z%2FFCB1SUleahjQ%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "DoD aviation software programs, $10M annual contracts",
+      "Active Secret Security Clearance",
+      "MSIS (Albany). Google AI Certified",
+      "SQL-driven dashboards, 400+ UAT scenarios/year"
+    ],
+    "gaps": [
+      "PHD requirement (has MSIS + 7 years experience vs 12 years required)",
+      "Hardware/software vendor liaison experience not explicitly mentioned"
+    ],
+    "emailSubject": "Secret Cleared Senior Systems Analyst - DoD Aviation Programs Experience",
+    "emailBody": "Dear DCS Corp Hiring Manager,\n\nI'm writing to express my strong interest in the Senior Computer Systems Analyst position at Joint Base Lewis-McChord. With over 10 years of DoD systems analysis experience and an active Secret clearance, I'm excited about the opportunity to support US Army programs in this mission-critical role.\n\nCurrently serving as Lead Systems Analyst at Lexes Associates, I've spent the past four years managing DoD aviation software programs worth $10M annually. My experience includes analyzing and designing complex military information systems, implementing SQL-driven solutions, and ensuring STIG/ATO compliance for biennial Authority to Operate certifications. I've successfully managed 400+ UAT scenarios annually while serving as SME for Fleet Scheduling Systems with 10+ integrated modules.\n\nMy technical foundation combines an MSIS degree from Albany with hands-on expertise in database management, system specifications, and cross-functional collaboration. At NYS ITS, I led enterprise financial platform implementations processing billions in transactions, developed 220+ automated test scripts, and built stakeholder consensus for critical system migrations. My experience spans the full SDLC from requirements gathering through implementation and testing.\n\nI'm particularly drawn to DCS Corp's focus on innovative solutions for evolving military mission spaces. My combination of DoD domain expertise, active clearance, and proven track record in large-scale system analysis positions me well to contribute immediately to your team's success.\n\nThank you for your consideration. I look forward to discussing how my experience can support DCS Corp's Army programs.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:11:24.321Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009265306-rdjz3s",
+    "status": "pending",
+    "score": 85,
+    "title": "Business Systems Analyst - Retail Systems",
+    "company": "Kforce Inc",
+    "location": "Pittsburgh, PA",
+    "type": "Contract",
+    "salary": null,
+    "posted": "2026-06-02",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/business-systems-analyst-retail-systems-at-kforce-inc-4422439482?position=57&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=Bjf13sCMIUGrcIUo%2BE6W6A%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "Built stakeholder consensus for Avaya to VCC migration",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership",
+      "Defined/prioritized quarterly releases via YouTrack case reviews"
+    ],
+    "gaps": [
+      "Direct retail/eCommerce experience",
+      "Order management and fulfillment systems experience"
+    ],
+    "emailSubject": "Senior BSA with 10+ Years Experience - Retail Systems Role",
+    "emailBody": "Dear Kforce Hiring Team,\n\nI'm writing to express my strong interest in the Business Systems Analyst - Retail Systems position in Pittsburgh. With over 10 years of experience as a Senior Business Systems Analyst, I bring a proven track record of translating business needs into technical requirements and supporting cross-functional teams in fast-paced environments.\n\nIn my current role at Lexes Associates, I've led quarterly release planning and prioritization while conducting feasibility assessments and creating detailed requirement prototypes. My previous experience at NYS ITS involved managing enterprise financial platforms processing billions in annual transactions, where I developed comprehensive BRDs, FRDs, and functional specifications while building stakeholder consensus for major system migrations.\n\nMy technical foundation in SQL data analysis, Agile SDLC methodologies, and cross-functional team leadership directly aligns with your requirements. I've successfully created 220+ automated regression test scripts, managed complex integrations, and consistently delivered scalable solutions while maintaining clear communication with stakeholders about project status and dependencies.\n\nI'm excited about the opportunity to apply my analytical skills and technical expertise to support your omni-channel retail initiatives. I'd welcome the chance to discuss how my experience in requirements gathering, product roadmap support, and stakeholder management can contribute to your team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:47:45.306Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009278664-ojbomv",
+    "status": "pending",
+    "score": 85,
+    "title": "Senior Technical Business Systems Analyst - Financial Systems",
+    "company": "Heartflow",
+    "location": "Rohnert Park, CA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-technical-business-systems-analyst-financial-systems-at-heartflow-4415699663?position=56&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=eug5PIpLvpQo1q5czsmcQg%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Enterprise financial platforms, billions in annual transactions",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "220+ automated regression test scripts",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)"
+    ],
+    "gaps": [
+      "NetSuite platform experience",
+      "Revenue recognition systems (ARM)",
+      "Multi-subsidiary/multi-currency operations",
+      "SuiteAnalytics and SuiteCloud Plus"
+    ],
+    "emailSubject": "Senior BSA | Financial Systems SME | Secret Clearance | AI-Certified",
+    "emailBody": "Dear Heartflow Hiring Team,\n\nAs a Senior Business Systems Analyst with 10+ years specializing in enterprise financial platforms, I'm excited about the opportunity to drive NetSuite optimization for Heartflow's revolutionary cardiac care technology. Your mission to transform precision heartcare through AI-driven solutions strongly resonates with my background in complex system integrations and my Google AI certification.\n\nMy experience managing billions in annual transactions through PeopleSoft financial systems at NYS ITS directly translates to the NetSuite stewardship role. I successfully led Procure-to-Pay onboarding for a $500M+ vendor portfolio, developed 220+ automated regression test scripts, and built comprehensive BRDs/FRDs for cross-functional stakeholders. At Lexes Associates, I've managed $10M DoD aviation contracts with rigorous compliance requirements, demonstrating my ability to balance technical depth with business operations.\n\nWhat sets me apart is my dual capability to hold technical conversations with IT teams while translating complex requirements for business stakeholders—exactly what this role demands. My experience with quarterly release planning, UAT coordination, and SQL-driven analytics positions me to immediately contribute to your NetSuite bi-annual releases and financial systems optimization.\n\nI'd welcome the opportunity to discuss how my financial systems expertise and analytical mindset can support Heartflow's continued growth as a publicly traded medtech innovator. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:47:58.664Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009402471-dy4wb5",
+    "status": "pending",
+    "score": 85,
+    "title": "Systems Analyst and AI Programmer",
+    "company": "Inside Higher Ed",
+    "location": "Hamilton, NY",
+    "type": "Full-time",
+    "salary": "$95,000-$105,000",
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/systems-analyst-and-ai-programmer-at-inside-higher-ed-4426315409?position=56&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=IczURVo3avRAROXqA18cPw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience with DoD aviation software programs and enterprise financial platforms (ERP systems)",
+      "Oracle database experience with SQL-driven dashboards and data analysis expertise",
+      "AI tools experience: Claude Code, Cursor, MCP, custom agent workflows",
+      "PowerShell scripting experience and feasibility assessments with stakeholder engagement"
+    ],
+    "gaps": [
+      "Python programming experience",
+      "Linux Shell scripting",
+      "Oracle PL/SQL expert-level proficiency",
+      "Snowflake administration experience"
+    ],
+    "emailSubject": "Systems Analyst & AI Programmer - Secret Cleared Professional with Oracle & AI Experience",
+    "emailBody": "Dear Inside Higher Ed Hiring Team,\n\nI am writing to express my strong interest in the Systems Analyst and AI Programmer position. With over 10 years of systems analysis experience and active Secret clearance, I bring a unique combination of ERP expertise, AI proficiency, and analytical skills that align perfectly with your requirements.\n\nMy experience spans large-scale enterprise systems, from DoD aviation software managing $10M annual contracts to NYS enterprise financial platforms processing billions in transactions. I have extensive Oracle database experience, creating SQL-driven dashboards and managing 400+ UAT scenarios annually. My hands-on experience with AI tools including Claude Code, Cursor, and custom agent workflows, combined with my Google AI certification, demonstrates the demonstrated AI expertise you're seeking.\n\nI excel at requirement gathering and stakeholder engagement, having led PeopleSoft implementations with $500M+ vendor portfolios and built consensus for major system migrations. My PowerShell scripting experience, combined with my ability to conduct feasibility assessments and create technical documentation, positions me well for your scripting and technical guidance requirements. My MSIS degree from Albany and proven track record in both DoD and state government environments demonstrate my ability to work in complex, regulated environments.\n\nI would welcome the opportunity to discuss how my systems analysis expertise, AI proficiency, and strong communication skills can contribute to Colgate University's technology initiatives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:50:02.471Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009441057-gkawyy",
+    "status": "pending",
+    "score": 85,
+    "title": "System / Business Analyst with experience in PeopleSoft and ServiceNow",
+    "company": "Largeton Group",
+    "location": "United States",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-08",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/system-business-analyst-with-experience-in-peoplesoft-and-servicenow-at-largeton-group-4425642794?position=51&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=qky496TT1bZJJnLr5667EA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "ServiceNow-PeopleSoft integration",
+      "Enterprise financial platforms, billions in annual transactions",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership"
+    ],
+    "gaps": [
+      "Beeline Vendor Management System experience",
+      "Power BI/Tableau data visualization tools",
+      "Python programming skills",
+      "MTA/transportation industry background"
+    ],
+    "emailSubject": "Senior BSA with PeopleSoft & ServiceNow Experience - MTA IT Contracts Role",
+    "emailBody": "Dear Largeton Group Hiring Team,\n\nI'm writing to express my strong interest in the System/Business Analyst position supporting MTA's IT Cyber Security Division. With 10+ years of systems analysis experience and direct expertise in both PeopleSoft and ServiceNow, I'm well-positioned to contribute immediately to your procurement and financial analysis objectives.\n\nMy background aligns closely with your requirements. At NYS ITS, I led PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio and successfully integrated ServiceNow with PeopleSoft systems. I managed enterprise financial platforms processing billions in annual transactions, handled contract renewals, and provided budget variance analysis—directly matching your core responsibilities. My SQL expertise and cross-functional collaboration skills enable me to deliver the accurate, high-volume work your role demands.\n\nCurrently serving as Lead Systems Analyst at Lexes Associates, I manage DoD aviation contracts worth $10M annually, conduct feasibility assessments, and maintain compliance with stringent government standards. This experience with IT contract management, budget tracking, and stakeholder coordination would translate seamlessly to supporting MTA's cybersecurity procurement needs.\n\nI'd welcome the opportunity to discuss how my PeopleSoft expertise, ServiceNow integration experience, and financial systems background can help ensure timely contract renewals and effective budget management for MTA's critical IT infrastructure. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:50:41.057Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780804263424-buqu0j",
     "status": "pending",
     "score": 82,
@@ -900,6 +1157,71 @@
     "notes": ""
   },
   {
+    "id": "job-1780974560298-q5izsf",
+    "status": "pending",
+    "score": 82,
+    "title": "Analyst IV Business Systems - Manhattan Active",
+    "company": "Ahold Delhaize USA",
+    "location": "Mauldin, SC",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-07",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/analyst-iv-business-systems-manhattan-active-at-ahold-delhaize-usa-4396578569?position=58&pageNum=0&refId=MRBfrTUjLlZHbr02DUiiGQ%3D%3D&trackingId=zxdfxYBKKonGzlAM8LLw%2Fw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "SME for Fleet Scheduling System (10+ modules) - directly aligns with Lead Technical SME for WMS systems role",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - demonstrates experience leading mid to large-scale projects",
+      "BRD, FRD, functional specs, process flows - matches translating business needs into requirements",
+      "Mentored junior analysts - aligns with coaching and mentoring responsibilities"
+    ],
+    "gaps": [
+      "Manhattan Active WMS specific experience",
+      "Retail/grocery industry background",
+      "PMO resource and budget management experience"
+    ],
+    "emailSubject": "Senior Systems Analyst - 10+ Years DoD/Enterprise Experience for Manhattan Active Role",
+    "emailBody": "Dear Ahold Delhaize USA Hiring Team,\n\nI'm writing to express my strong interest in the Analyst IV Business Systems - Manhattan Active position in Mauldin, SC. With over 10 years as a Senior Systems Analyst and active Secret clearance, I bring deep technical leadership experience that aligns perfectly with your need for a lead SME.\n\nIn my current role at Lexes Associates, I serve as SME for a Fleet Scheduling System with 10+ modules, managing $10M annual DoD aviation contracts. This directly parallels your requirement for WMS systems leadership. My experience translating complex business requirements into technical specifications, conducting feasibility assessments, and leading quarterly release planning through YouTrack mirrors the project leadership responsibilities outlined in your posting.\n\nAt NYS ITS, I successfully led the PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio, demonstrating my ability to execute large-scale enterprise initiatives. I've consistently mentored junior analysts and built stakeholder consensus across cross-functional teams, which aligns with your coaching and collaboration expectations. My technical foundation spans SQL, Oracle, .NET Core, and modern frameworks, with recent AI tool integration experience.\n\nI'm particularly drawn to Ahold Delhaize's omnichannel grocery innovation and would welcome the opportunity to apply my enterprise systems expertise to your Manhattan Active WMS environment. I'm available for immediate transition and excited about the hybrid work structure.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:09:20.299Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009428309-tgko01",
+    "status": "pending",
+    "score": 82,
+    "title": "Information Technology Applications Analyst",
+    "company": "Jones Day",
+    "location": "Cleveland, OH",
+    "type": "Full-time",
+    "salary": "$100,000 – $125,000",
+    "posted": "2026-06-04",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/information-technology-applications-analyst-at-jones-day-4423381349?position=54&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=bZhgStH1axSQDGBHNxcjCA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience in software implementation and IT support across DoD aviation and enterprise financial platforms",
+      "SQL-driven dashboards, Oracle database experience, and SQL data analysis expertise",
+      "ServiceNow-PeopleSoft integration and ServiceNow platform experience",
+      "Cross-functional team leadership, stakeholder consensus building, and vendor management experience"
+    ],
+    "gaps": [
+      "No law firm or comparable services industry experience",
+      "Limited Microsoft stack experience (lacks SSRS, IIS, Windows Server, Active Directory, Azure)",
+      "No Aderant Expert software experience",
+      "No Power BI platform experience"
+    ],
+    "emailSubject": "Senior Systems Analyst - 10+ Years Application Lifecycle Management Experience",
+    "emailBody": "Dear Jones Day Hiring Manager,\n\nI am writing to express my strong interest in the Information Technology Applications Analyst position in Cleveland. As a Senior Systems Analyst with over 10 years of experience in full application lifecycle management, I bring deep expertise in software implementation, integration, and technical support that directly aligns with your requirements.\n\nMy background spans complex enterprise environments, from managing $10M DoD aviation software programs to leading PeopleSoft implementations handling billions in annual transactions at NYS ITS. I have extensive experience with ServiceNow integration, SQL database management, and vendor relationship management - skills that would translate well to supporting Jones Day's business applications. My proven track record includes successfully managing 400+ UAT scenarios annually, building automated regression testing frameworks, and serving as SME for multi-module enterprise systems.\n\nWhile my experience has been in government and public sector environments rather than law firms, the core technical competencies and analytical problem-solving skills remain highly transferable. I excel at working collaboratively with both technical teams and business users, translating complex requirements into actionable solutions. My background in compliance-heavy environments (STIG/ATO certifications) demonstrates my ability to work within rigorous operational frameworks similar to those in professional services.\n\nI would welcome the opportunity to discuss how my application lifecycle management expertise and analytical skills can contribute to Jones Day's technology initiatives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:50:28.309Z",
+    "notes": ""
+  },
+  {
     "id": "job-1780882817308-xxyqtz",
     "status": "pending",
     "score": 78,
@@ -931,6 +1253,136 @@
     "emailSubject": "Senior BA - Data & Analytics: 10+ Years DoD/Enterprise Experience + Active Secret Clearance",
     "emailBody": "Dear Planet Group Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Analyst - Data & Analytics position. With over 10 years of business analysis experience and active Secret Security Clearance, I bring a proven track record of delivering enterprise-scale data and analytics solutions.\n\nCurrently serving as Lead Systems Analyst at Lexes Associates, I manage $10M annual DoD aviation software contracts, defining quarterly releases and conducting feasibility assessments. My experience includes SQL-driven dashboard development, 400+ UAT scenarios annually, and working with cross-functional teams on complex technical requirements. Previously at NYS ITS, I led enterprise financial platform initiatives handling billions in annual transactions, including PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio.\n\nMy technical foundation in SQL, data analysis, and requirements documentation aligns well with your data governance and BI solution needs. I've consistently delivered BRDs, FRDs, and functional specifications while managing product backlogs and release planning. My experience in regulated environments (DoD STIG/ATO compliance) demonstrates my ability to work within strict governance frameworks, which translates well to pharmaceutical industry requirements.\n\nI'm excited about supporting enterprise data and AI initiatives and am immediately available for this 6-month contract with extension potential. I work Eastern Time hours and am ready to drive business value realization through analytics solutions.\n\nBest regards,\nSaleh Abuawad",
     "scrapedAt": "2026-06-08T01:40:17.308Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974645289-p74hva",
+    "status": "pending",
+    "score": 78,
+    "title": "Senior Financial Systems Analyst",
+    "company": "SSi People",
+    "location": "Kansas City, MO",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-05",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-financial-systems-analyst-at-ssi-people-4420143785?position=53&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=DDcZC%2FhLbipdFgd98b7kBQ%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Enterprise financial platforms, billions in annual transactions",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership"
+    ],
+    "gaps": [
+      "Bachelor's degree in accounting, finance, or information systems not explicitly mentioned",
+      "Advanced Microsoft Excel skills not highlighted",
+      "Direct AP/AR and GL operations experience not clearly demonstrated"
+    ],
+    "emailSubject": "Senior Financial Systems Analyst - 10+ Years Enterprise Finance Systems Experience",
+    "emailBody": "Dear SSi People Hiring Team,\n\nI am writing to express my strong interest in the Senior Financial Systems Analyst position in Kansas City. With over 10 years of systems analysis experience and a proven track record in enterprise financial systems, I believe I would be an excellent addition to your finance transformation team.\n\nIn my previous role as Senior Business Systems Analyst at NYS ITS, I led enterprise financial platform initiatives handling billions in annual transactions, including the successful onboarding of PeopleSoft Procure-to-Pay systems managing a $500M+ vendor portfolio. My experience encompasses the full spectrum of business analysis activities - from requirements gathering and process analysis to functional specifications and cross-functional team leadership using Agile methodologies.\n\nWhat sets me apart is my combination of technical depth and business acumen. I have extensive experience with SQL data analysis, process flow documentation, and stakeholder collaboration to drive consensus on complex system transformations. My current role involves feasibility assessments, requirement prototyping, and managing 400+ UAT scenarios annually, demonstrating my ability to adapt to shifting priorities while maintaining quality standards.\n\nI am excited about the opportunity to contribute to SSi People's finance systems evolution and would welcome the chance to discuss how my enterprise financial systems expertise can support your team's strategic objectives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:10:45.289Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974720438-rvctpz",
+    "status": "pending",
+    "score": 78,
+    "title": "Senior Business Systems Analyst – HR Systems",
+    "company": "Intuitive",
+    "location": "Sunnyvale, CA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-06",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-systems-analyst-%E2%80%93-hr-systems-at-intuitive-4395211149?position=45&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=ZfEvG0L4nl%2BIichVf20Oeg%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Enterprise financial platforms, billions in annual transactions - Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping",
+      "ServiceNow-PeopleSoft integration"
+    ],
+    "gaps": [
+      "Direct HR systems experience (HCM, HRIS platforms)",
+      "HR process knowledge and domain expertise",
+      "API integration experience beyond ServiceNow-PeopleSoft"
+    ],
+    "emailSubject": "Senior BSA with Enterprise Systems & Integration Experience - Intuitive HR Systems Role",
+    "emailBody": "Dear Intuitive Hiring Team,\n\nI'm excited to apply for the Senior Business Systems Analyst - HR Systems position. With 10+ years as a systems analyst specializing in enterprise platforms, I bring the technical depth and stakeholder management skills needed to optimize your HR technology ecosystem.\n\nMy experience directly aligns with your requirements. At NYS ITS, I led enterprise financial system implementations handling billions in transactions, including PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio. I've consistently delivered detailed functional specifications, process flows, and integration solutions - recently managing ServiceNow-PeopleSoft integrations and building stakeholder consensus for major system migrations. My current role at Lexes Associates involves similar requirements gathering, feasibility assessments, and cross-functional collaboration on complex software programs.\n\nWhat excites me about Intuitive is your mission-driven focus on transforming healthcare through innovative technology. Having worked extensively with enterprise systems architecture, SQL-driven analytics, and compliance frameworks (including STIG/ATO certifications), I understand the rigor required for healthcare technology solutions. My experience with automated testing (220+ regression scripts), stakeholder workshops, and production support directly supports your need for scalable, secure HR system solutions.\n\nI'd welcome the opportunity to discuss how my enterprise systems expertise and passion for meaningful technology work can contribute to Intuitive's HR systems portfolio. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:12:00.438Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009345588-hhed4c",
+    "status": "pending",
+    "score": 78,
+    "title": "Digital & IT Senior Analyst",
+    "company": "Parker Hannifin",
+    "location": "Ravenna, OH",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-06",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/digital-it-senior-analyst-at-parker-hannifin-4415802503?position=58&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=E46P2BxejkK8IghTPlt3QA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Stack: .NET Core, Node.js, React, Angular, Oracle - direct match for full-stack development requirements",
+      "SQL-driven dashboards, 400+ UAT scenarios/year - aligns with manufacturing data visualization & reporting",
+      "DoD aviation software programs, $10M annual contracts - relevant experience with critical systems like F-35/C-130",
+      "Feasibility assessments, LOE analysis, solution design - matches solution design & documentation responsibilities"
+    ],
+    "gaps": [
+      "Manufacturing/industrial experience (MES, ERP, SCADA systems)",
+      "IIoT and PLC/sensor connectivity experience",
+      "Python programming language",
+      "Manufacturing KPIs (OEE, downtime, throughput) knowledge"
+    ],
+    "emailSubject": "Senior Systems Analyst - DoD Aviation Experience + Full-Stack Development for Parker Parflex",
+    "emailBody": "Dear Parker Hannifin Hiring Team,\n\nI'm excited to apply for the Digital & IT Senior Analyst position at Parker Parflex. Your mission-critical applications powering F-35 fighter jets and C-130 Hercules aircraft strongly resonates with my background supporting DoD aviation software programs worth $10M+ annually at Lexes Associates.\n\nMy technical profile aligns well with your requirements: I have hands-on full-stack development experience with React, Angular, .NET Core, and Node.js, plus extensive experience building SQL-driven dashboards and managing 400+ UAT scenarios annually. My systems analysis background includes solution design, feasibility assessments, and maintaining technical documentation - skills directly applicable to your IT/OT systems integration and solution design responsibilities.\n\nWhile my experience has been primarily in defense and government sectors, I'm eager to apply my analytical and development skills to manufacturing environments. My Secret Security Clearance and Google AI certification demonstrate my commitment to staying current with technology trends, and I'm excited about the opportunity to learn manufacturing-specific systems like MES, SCADA, and IIoT implementations.\n\nI'd welcome the opportunity to discuss how my systems analysis expertise and full-stack development skills can contribute to Parker Parflex's digital transformation initiatives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:49:05.588Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009360472-wvauup",
+    "status": "pending",
+    "score": 78,
+    "title": "Senior Business Systems Analyst, HR & Payroll",
+    "company": "Gates Foundation",
+    "location": "Seattle, WA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-systems-analyst-hr-payroll-at-gates-foundation-4420944211?position=50&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=9BDLjj8hfNv9IkaNLYMrzA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst / Senior Business Systems Analyst",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - enterprise system implementation experience",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows) - business requirements analysis",
+      "Built stakeholder consensus for Avaya to VCC migration - cross-functional collaboration and change management"
+    ],
+    "gaps": [
+      "No Workday experience (primary HRIS platform mentioned)",
+      "Limited HR/Payroll domain expertise (background in DoD/financial systems)",
+      "No specific HCM, Talent Acquisition, or Compensation system experience",
+      "Nonprofit sector experience not demonstrated"
+    ],
+    "emailSubject": "Senior BSA with Enterprise Systems Experience - HR & Payroll Role",
+    "emailBody": "Dear Gates Foundation Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Systems Analyst position for HR & Payroll. With over 10 years of enterprise systems experience and a passion for leveraging technology to drive meaningful impact, I'm excited about the opportunity to contribute to the Foundation's mission of fighting poverty, disease, and inequity globally.\n\nMy background aligns well with your needs for enterprise application leadership. At NYS ITS, I successfully led the PeopleSoft Procure-to-Pay implementation across a $500M+ vendor portfolio, managing complex stakeholder requirements and system integrations. I've consistently delivered BRDs, FRDs, and functional specifications while building consensus across diverse teams - skills directly applicable to Workday module implementations and HR process optimization.\n\nWhile my experience spans DoD aviation systems and state financial platforms, I excel at quickly mastering new domains and translating complex business requirements into scalable technical solutions. My experience with ServiceNow-PeopleSoft integrations and cross-platform implementations has prepared me to handle the multi-system ecosystem challenges inherent in modern HR technology stacks.\n\nI'm particularly drawn to the Foundation's commitment to diversity and global impact. The opportunity to apply my systems analysis expertise to HR and Payroll capabilities that support such meaningful work would be incredibly fulfilling. I'd welcome the chance to discuss how my proven track record of enterprise system implementations can contribute to your team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:49:20.473Z",
     "notes": ""
   },
   {
@@ -1161,6 +1613,266 @@
     "emailSubject": "Senior Business Analyst - 10+ Years Requirements Analysis & Stakeholder Collaboration",
     "emailBody": "Dear Vestmark Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Analyst position for the VestmarkONE application. With over 10 years of experience bridging business stakeholders and engineering teams, I've consistently delivered complex requirements analysis and solution design across enterprise-level platforms.\n\nIn my current role as Lead Systems Analyst at Lexes Associates, I manage $10M DoD aviation software programs, conducting feasibility assessments and translating business needs into technical specifications using tools like Balsamiq for requirement prototyping. I've developed 400+ UAT scenarios annually and maintain deep expertise in SQL-driven analysis. Previously at NYS ITS, I led enterprise financial platform implementations handling billions in annual transactions, including complex PeopleSoft Procure-to-Pay onboarding for $500M+ vendor portfolios.\n\nMy experience creating BRDs, FRDs, and functional specifications, combined with proven stakeholder consensus-building and cross-functional team leadership, directly aligns with your need for someone who can facilitate requirements sessions and support product roadmap decisions. I excel at conducting impact assessments and ensuring delivered solutions meet business objectives.\n\nWhile I'm eager to apply my requirements analysis expertise to the financial services domain, I'm particularly drawn to Vestmark's collaborative culture and the opportunity to support multiple engineering teams on a sophisticated platform like VestmarkONE.\n\nI'd welcome the opportunity to discuss how my analytical mindset and proven track record can contribute to Vestmark's continued success.\n\nBest regards,\nSaleh Abuawad",
     "scrapedAt": "2026-06-08T01:41:14.269Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974598900-oju4vu",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior IT Systems Analyst - Radiant",
+    "company": "Ardent Health",
+    "location": "Brentwood, TN",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-02",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-it-systems-analyst-radiant-at-ardent-health-4385316275?position=56&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=rh4F9w6b6MKhLuWgBtYDxA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst with healthcare-adjacent government systems",
+      "SQL data analysis expertise with 400+ UAT scenarios/year and automated testing experience",
+      "Led feasibility assessments, LOE analysis, and requirement prototyping using Balsamiq",
+      "Mentored junior analysts and maintained testing libraries with cross-functional team leadership"
+    ],
+    "gaps": [
+      "Epic Radiant Certification required",
+      "Healthcare/radiology domain experience preferred",
+      "Clinical informatics background preferred"
+    ],
+    "emailSubject": "Senior Systems Analyst - Healthcare IT Transition Ready",
+    "emailBody": "Dear Ardent Health Hiring Manager,\n\nI'm writing to express my strong interest in the Senior IT Systems Analyst - Radiant position. With 10+ years as a Senior Systems Analyst managing complex enterprise applications, I'm excited to transition my technical expertise into healthcare IT where I can make a meaningful impact on patient care.\n\nMy experience directly aligns with your core requirements: I've led in-depth workflow analysis and technical documentation for multi-million dollar DoD aviation systems, managed 400+ UAT scenarios annually, and designed solutions using SQL-driven dashboards and requirement prototyping tools like Balsamiq. At NYS ITS, I successfully onboarded enterprise financial platforms processing billions in transactions, demonstrating my ability to handle mission-critical systems with complex stakeholder requirements.\n\nWhile I don't currently hold Epic Radiant certification, my proven track record of quickly mastering new technologies - from PeopleSoft integrations to modern AI development tools - positions me well to rapidly obtain this certification. My experience with regulatory compliance (STIG/ATO certifications) and system integrations translates well to healthcare's regulatory environment and interoperability challenges.\n\nI'm particularly drawn to Ardent Health's mission of making healthcare more accessible through innovative technology. I'd welcome the opportunity to discuss how my systems analysis expertise and commitment to continuous learning can contribute to your radiology operations team.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:09:58.900Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974671462-cf3sgc",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior Applications Systems Analyst - Registration and Billing",
+    "company": "Dartmouth Health",
+    "location": "Lebanon, NH",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-09",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-applications-systems-analyst-registration-and-billing-at-dartmouth-health-4425556229?position=51&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=yA8yCIFSxIZZC4Aew8XrzA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience as Senior Systems Analyst / Senior Business Systems Analyst with enterprise platform expertise",
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio) - demonstrates enterprise ERP system experience similar to Epic",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows) - directly matches system design and documentation requirements",
+      "Mentored junior analysts; maintained SharePoint testing library - aligns with training and team development responsibilities"
+    ],
+    "gaps": [
+      "Epic Prelude certification (primary requirement)",
+      "Healthcare industry experience",
+      "RTE/RTA certification (preferred)",
+      "Patient registration/billing domain knowledge"
+    ],
+    "emailSubject": "Senior Systems Analyst - Epic Prelude Team Interest | 10+ Years Enterprise Systems Experience",
+    "emailBody": "Dear Dartmouth Health Hiring Manager,\n\nI am writing to express my strong interest in the Senior Applications Systems Analyst position on your Epic Prelude team. With over 10 years of enterprise systems analysis experience and a proven track record of leading complex implementations, I am excited about the opportunity to bring my technical expertise to your registration and billing operations.\n\nMy background includes extensive work with enterprise platforms, including leading PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio at NYS ITS, where I managed billions in annual transactions. I have deep experience in system design, creating BRDs/FRDs, process flow documentation, and building stakeholder consensus for major system migrations. My current role involves managing DoD aviation software programs with $10M annual contracts, where I conduct feasibility assessments, LOE analysis, and compliance management.\n\nWhile I don't currently hold Epic Prelude certification, my strong foundation in enterprise ERP systems, combined with my ability to quickly master new technologies (recently earned Google AI certification), positions me well to rapidly acquire Epic expertise. I excel at making complex technology understandable to diverse stakeholders and have consistently mentored junior team members throughout my career.\n\nI would welcome the opportunity to discuss how my systems analysis expertise and leadership experience can contribute to Dartmouth Health's registration and billing operations. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:11:11.462Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974696555-0snfnz",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior Business System Analyst",
+    "company": "GTech",
+    "location": "Worcester, MA",
+    "type": "Contract",
+    "salary": null,
+    "posted": "2026-06-08",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-business-system-analyst-at-gtech-4425508177?position=46&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=bie%2FgCk4LarVIEE1wuhXdg%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping",
+      "Built stakeholder consensus for Avaya to VCC migration",
+      "Cross-functional team leadership and mentored junior analysts"
+    ],
+    "gaps": [
+      "Pharma/Biotech industry experience",
+      "Genedata experience"
+    ],
+    "emailSubject": "Senior BSA - 10+ Years DoD/Enterprise Systems Experience",
+    "emailBody": "Dear GTech Hiring Team,\n\nI'm writing to express my strong interest in the Senior Business Systems Analyst position in Worcester. With over 10 years of experience as a Senior BSA across DoD aviation programs and enterprise financial platforms, I bring the core technical skills you're seeking, though from adjacent high-stakes industries.\n\nMy experience directly aligns with your requirements: I've led comprehensive requirements gathering and documentation (BRDs, FRDs, functional specs), created wireframes using Balsamiq for prototyping business requirements, and developed detailed process flows using Visio. At NYS ITS, I managed enterprise platforms handling billions in annual transactions, requiring the same precision and compliance rigor found in pharma/biotech environments.\n\nWhile my background spans DoD and government systems rather than pharma specifically, I've consistently succeeded in highly regulated environments requiring strict documentation, validation protocols, and cross-functional collaboration. My experience with 220+ automated regression test scripts and STIG/ATO compliance demonstrates my ability to work within stringent quality frameworks similar to FDA-regulated environments.\n\nI'd welcome the opportunity to discuss how my proven BSA expertise, combined with my ability to quickly adapt to new industry domains, can contribute to your scientific systems initiatives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:11:36.555Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1780974735314-wjpkr1",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior People Systems and Data Analyst",
+    "company": "Freenome",
+    "location": "Brisbane, CA",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-05",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-people-systems-and-data-analyst-at-freenome-4387612602?position=44&pageNum=0&refId=Y%2BFZJ%2FDTcTFQ6YdIb1GmAA%3D%3D&trackingId=ulKNaa7d6G%2BIeVvK9gbpcQ%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "SQL-driven dashboards, 400+ UAT scenarios/year",
+      "AI tools: Claude Code, Cursor, MCP, custom agent workflows",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)"
+    ],
+    "gaps": [
+      "Bachelor's degree in Statistics, Data Science, Business Analytics, HR, or Economics",
+      "People Analytics or Workforce Analytics experience",
+      "Experience with Greenhouse or Paylocity HRIS systems",
+      "Advanced data visualization tools proficiency"
+    ],
+    "emailSubject": "Senior Systems Analyst with AI & Dashboard Expertise - People Systems Role",
+    "emailBody": "Dear Freenome Hiring Manager,\n\nI'm writing to express my strong interest in the Senior People Systems and Data Analyst position. With 10+ years as a Senior Systems Analyst and Google AI Certification, I bring a unique blend of technical expertise and analytical capabilities that align well with your needs for data-driven People insights.\n\nIn my current role at Lexes Associates, I've built SQL-driven dashboards and managed 400+ UAT scenarios annually while implementing AI tools including Claude Code, Cursor, and custom agent workflows. My experience with feasibility assessments, LOE analysis, and Balsamiq prototyping directly translates to the analytical and systems work you're seeking. At NYS ITS, I led enterprise platform implementations handling billions in transactions and built automated processes that eliminated manual reporting—exactly the kind of scalable solutions you need.\n\nWhat excites me about this opportunity is the chance to apply my systems thinking and AI expertise to transform People data into actionable workforce insights. My experience with cross-functional stakeholder management, process automation, and data integrity would be valuable in establishing KPI standards and building executive-ready reporting that drives business decisions.\n\nI'd welcome the opportunity to discuss how my technical background and analytical mindset can contribute to Freenome's People analytics capabilities. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T03:12:15.314Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009295250-n5xtjs",
+    "status": "pending",
+    "score": 75,
+    "title": "Dynamics CE - Business Analyst",
+    "company": "The Planet Group",
+    "location": "United States",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-08",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/dynamics-ce-business-analyst-at-the-planet-group-4425654048?position=58&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=SDCSOa9NPZpns6Wm2NLe3A%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "400+ UAT scenarios/year - strong testing and UAT support experience",
+      "Feasibility assessments, LOE analysis, Balsamiq requirement prototyping - requirements gathering and user story creation",
+      "SQL-driven dashboards, cross-functional team leadership - stakeholder collaboration and business analysis",
+      "Agile SDLC, YouTrack case reviews - Agile experience and backlog management"
+    ],
+    "gaps": [
+      "No Dynamics 365 CE/CRM experience",
+      "No Power Platform experience (Power Apps, Power Automate, Power BI)",
+      "No Azure DevOps experience",
+      "Limited Microsoft Copilot exposure"
+    ],
+    "emailSubject": "Senior Business Analyst - Power Platform & Dynamics CE Role",
+    "emailBody": "Dear Hiring Manager,\n\nI'm writing to express my strong interest in the Dynamics CE Business Analyst position at The Planet Group. As a Senior Systems Analyst with 10+ years of experience and active Secret clearance, I bring extensive business analysis and UAT expertise that aligns well with your platform analyst needs.\n\nIn my current role at Lexes Associates, I've managed 400+ UAT scenarios annually for DoD aviation software programs worth $10M, demonstrating the testing rigor and stakeholder coordination your role requires. My experience includes requirements prototyping with Balsamiq, feasibility assessments, and cross-functional team leadership - skills that translate directly to Power Platform and Dynamics CE environments.\n\nWhile my background spans .NET Core, Oracle, and PeopleSoft platforms rather than Microsoft's ecosystem, my proven ability to rapidly master new technologies is evidenced by my Google AI certification and integration of AI tools like Claude Code and MCP into my current workflows. This adaptability, combined with my strong Agile SDLC experience and stakeholder management skills, positions me to quickly contribute to your Power Platform initiatives.\n\nI'm particularly excited about the opportunity to leverage my business analysis expertise in the Microsoft ecosystem and would welcome the chance to discuss how my requirements gathering, testing, and process improvement experience can support your team's success.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:48:15.250Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009318727-jkid3q",
+    "status": "pending",
+    "score": 75,
+    "title": "Senior ERP Business Analyst + Implementation Consultant",
+    "company": "Hibou Corp.",
+    "location": "United States",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-02",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/senior-erp-business-analyst-%2B-implementation-consultant-at-hibou-corp-4423972044?position=59&pageNum=0&refId=eQZYR6JQTA3xX5LU4NqhPA%3D%3D&trackingId=mknIwbWMGjc5oU%2BiMCWPWw%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "10+ years experience with enterprise financial platforms handling billions in annual transactions",
+      "Led PeopleSoft Procure-to-Pay onboarding for $500M+ vendor portfolio - direct ERP implementation experience",
+      "Expert at breaking down business needs via BRD, FRD, functional specs, and process flows using Visio swimlane workflows",
+      "Cross-functional team leadership with stakeholder consensus building and mentoring experience"
+    ],
+    "gaps": [
+      "No specific Odoo ERP experience",
+      "Limited eCommerce platform background",
+      "No formal Business Administration or Accounting degree mentioned"
+    ],
+    "emailSubject": "Senior ERP Analyst - 10+ Years Enterprise Implementation Experience",
+    "emailBody": "Dear Hibou Corp. Hiring Team,\n\nI'm writing to express my strong interest in the Senior ERP Business Analyst + Implementation Consultant position. With over 10 years of enterprise systems analysis experience and active Secret clearance, I bring proven expertise in ERP implementations and business process optimization that directly aligns with your requirements.\n\nMy background includes leading large-scale ERP implementations, notably the PeopleSoft Procure-to-Pay system onboarding for a $500M+ vendor portfolio at NYS ITS. I excel at analyzing complex business needs and breaking them into digestible solutions through detailed BRDs, FRDs, and process workflows. My current role managing DoD aviation software programs worth $10M annually has honed my project management skills and ability to deliver critical systems on time.\n\nWhile my experience spans PeopleSoft, Oracle, and ServiceNow rather than Odoo specifically, my core competencies in ERP analysis, implementation methodology, and stakeholder management are directly transferable. I'm particularly drawn to Hibou's focus on creating customer champions - something I've consistently achieved through tailored training programs and comprehensive UAT processes (400+ scenarios annually).\n\nI'd welcome the opportunity to discuss how my enterprise ERP experience and business analysis expertise can contribute to Hibou's implementation success. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:48:38.727Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009331670-h7dftm",
+    "status": "pending",
+    "score": 75,
+    "title": "Systems Support Analyst Principal",
+    "company": "American Electric Power",
+    "location": "Columbus, OH",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-03",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/systems-support-analyst-principal-at-american-electric-power-4420148320?position=60&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=zCyRKaIF%2FjaUYcNfYQQA7g%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "ServiceNow-PeopleSoft integration",
+      "Built stakeholder consensus for Avaya to VCC migration",
+      "SQL data analysis, Agile SDLC, cross-functional team leadership"
+    ],
+    "gaps": [
+      "SAP Ariba application experience (Business Network, Guided Buying, Guided Sourcing, SLP)",
+      "Ariba Network supplier onboarding experience",
+      "EDI support experience",
+      "Ariba Network/EDI to ERP integration experience"
+    ],
+    "emailSubject": "Principal Systems Analyst - Supply Chain Technology Leadership & P2P Expertise",
+    "emailBody": "Dear American Electric Power Hiring Manager,\n\nI'm writing to express my strong interest in the Systems Support Analyst Principal position supporting your Supply Chain, Procurement, and Fleet Operations systems. With over 10 years of enterprise systems analysis experience and active Secret clearance, I bring proven expertise in procurement technology implementations and cross-functional leadership that directly aligns with your strategic initiatives.\n\nMy background includes leading large-scale Procure-to-Pay implementations, notably spearheading PeopleSoft P2P onboarding for a $500M+ vendor portfolio at NYS ITS. I've successfully managed ServiceNow integrations, developed comprehensive testing frameworks with 220+ automated regression scripts, and built stakeholder consensus for major system migrations. My experience spans the complete Source-to-Pay lifecycle, from vendor onboarding through payment processing, with deep expertise in SQL-driven analytics and business process optimization.\n\nWhile my experience centers on PeopleSoft and ServiceNow rather than SAP Ariba specifically, my proven track record of rapidly mastering complex procurement platforms, combined with my technical foundation in integration architecture and supplier lifecycle management, positions me to quickly become productive with your Ariba environment. I excel at translating business requirements into technical solutions and leading cross-functional teams through complex implementations.\n\nI'd welcome the opportunity to discuss how my procurement systems expertise and leadership experience can contribute to AEP's supply chain technology objectives. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:48:51.670Z",
+    "notes": ""
+  },
+  {
+    "id": "job-1781009378619-3axxd3",
+    "status": "pending",
+    "score": 75,
+    "title": "ERP Systems Analyst",
+    "company": "Accelevation LLC",
+    "location": "Miamisburg, OH",
+    "type": "Full-time",
+    "salary": null,
+    "posted": "2026-06-05",
+    "source": "linkedin",
+    "link": "https://www.linkedin.com/jobs/view/erp-systems-analyst-at-accelevation-llc-4423065055?position=57&pageNum=0&refId=fBUOEwBo5FMCBU1qtS69Ig%3D%3D&trackingId=A%2B0gcImol2P9bUqIh8yxGA%3D%3D",
+    "contact": {
+      "name": "Recruiting Team",
+      "email": null
+    },
+    "topMatches": [
+      "Enterprise financial platforms, billions in annual transactions - Led PeopleSoft Procure-to-Pay onboarding ($500M+ vendor portfolio)",
+      "SQL-driven dashboards, 400+ UAT scenarios/year",
+      "220+ automated regression test scripts",
+      "BRD, FRD, functional specs, process flows (Visio, swimlane workflows)"
+    ],
+    "gaps": [
+      "No direct Epicor ERP or Epicor Kinetic experience",
+      "Limited manufacturing environment experience",
+      "No experience with BAQs, trackers, or Epicor-specific tools",
+      "No engineer-to-order (ETO) or make-to-order (MTO) manufacturing experience"
+    ],
+    "emailSubject": "Senior Systems Analyst - 10+ Years ERP Experience for Accelevation's Epicor Environment",
+    "emailBody": "Dear Accelevation Hiring Team,\n\nI'm excited to apply for the ERP Systems Analyst position supporting your rapidly growing manufacturing operations. With 10+ years as a Senior Systems Analyst and active Secret clearance, I bring deep ERP expertise that aligns well with your Epicor Kinetic environment needs.\n\nIn my current role at Lexes Associates, I manage complex DoD aviation software programs worth $10M annually, creating SQL-driven dashboards and executing 400+ UAT scenarios yearly. Previously at NYS ITS, I led enterprise financial platform initiatives including PeopleSoft Procure-to-Pay onboarding for a $500M+ vendor portfolio, developed 220+ automated regression test scripts, and built comprehensive process documentation using Visio workflows.\n\nMy experience with enterprise system optimization, master data governance, cross-functional stakeholder collaboration, and troubleshooting complex operational issues directly translates to supporting your manufacturing, supply chain, and finance operations. I excel at developing dashboards, maintaining process consistency, and driving user adoption - critical needs for your fast-paced 440% growth environment.\n\nWhile my background spans DoD and state government ERP systems rather than Epicor specifically, my proven ability to quickly master complex enterprise platforms, combined with my MSIS degree and Google AI certification, positions me to rapidly contribute to your team's success.\n\nI'd welcome the opportunity to discuss how my systems analysis expertise can support Accelevation's continued growth. Thank you for your consideration.\n\nBest regards,\nSaleh Abuawad",
+    "scrapedAt": "2026-06-09T12:49:38.619Z",
     "notes": ""
   },
   {

@@ -2,6 +2,10 @@ require("dotenv").config();
 const fs = require("fs");
 const path = require("path");
 
+const {
+  validateClaudeResponse
+} = require("./validators/job-score-validator");
+
 const APIFY_TOKEN = process.env.APIFY_TOKEN;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
 const OUTPUT_DIR = process.env.OUTPUT_DIR || "./output";
@@ -148,10 +152,36 @@ Respond ONLY with a valid JSON object. No markdown, no backticks.
   });
   const data = await res.json();
   const text = data.content?.[0]?.text || "";
-  try { return JSON.parse(text); }
+  try {
+  const parsed = JSON.parse(text);
+
+  const validation = validateClaudeResponse(parsed);
+
+  if (!validation.valid) {
+    throw new Error(
+      "Claude response validation failed: " +
+      validation.errors.join(", ")
+    );
+  }
+
+  return parsed;
+}
   catch {
     const match = text.match(/\{[\s\S]*\}/);
-    if (match) return JSON.parse(match[0]);
+  if (match) {
+  const parsed = JSON.parse(match[0]);
+
+  const validation = validateClaudeResponse(parsed);
+
+  if (!validation.valid) {
+    throw new Error(
+      "Claude response validation failed: " +
+      validation.errors.join(", ")
+    );
+  }
+
+  return parsed;
+}
     throw new Error("Could not parse Claude response");
   }
 }
@@ -199,9 +229,12 @@ async function main() {
         scrapedAt: new Date().toISOString(),
         notes: ""
       });
-    } catch (err) {
-      console.log("  Error: " + err.message);
-    }
+}  catch (err) {
+    console.log(
+      "  Claude validation/scoring error: " +
+      err.message
+     );
+}
     if (i < newJobs.length - 1) await sleep(2000);
   }
 
