@@ -53,6 +53,53 @@ function extractEmployers(text) {
   return employers;
 }
 
+function extractSkills(text) {
+  const skills = [];
+
+  const knownSkills = [
+    "SQL",
+    "Oracle",
+    "PeopleSoft",
+    "ServiceNow",
+    "SharePoint",
+    "Tableau",
+    "React",
+    "Angular",
+    "Node.js",
+    ".NET Core",
+    "PowerShell",
+    "JavaScript",
+    "HTML",
+    "Cisco",
+    "Oracle Cloud",
+    "SQL Server",
+    "Siebel CRM",
+    "YouTrack",
+    "JIRA",
+    "Confluence",
+    "Visio",
+    "Balsamiq"
+  ];
+
+  for (const skill of knownSkills) {
+    const escapedSkill = skill.replace(
+      /[.*+?^${}()|[\]\\]/g,
+      "\\$&"
+    );
+
+    const regex = new RegExp(
+      escapedSkill,
+      "i"
+    );
+
+    if (regex.test(text)) {
+      skills.push(skill);
+    }
+  }
+
+  return skills;
+}
+
 function compareEntities(original, generated) {
   return generated.filter(
     entity =>
@@ -67,7 +114,8 @@ function calculateRisk(report) {
   const totalIssues =
     report.addedCertifications.length +
     report.addedDegrees.length +
-    report.addedEmployers.length;
+    report.addedEmployers.length +
+    report.addedSkills.length;
 
   if (totalIssues === 0) {
     return "LOW";
@@ -81,7 +129,9 @@ function calculateRisk(report) {
 }
 
 function main() {
-  const originalResume = loadFile("resume-output.txt");
+  const originalResume = loadFile(
+    "resume-output.txt"
+  );
 
   const generatedResume = loadFile(
     "output/resumes/Synechron_Senior_Business_Analyst.md"
@@ -105,6 +155,12 @@ function main() {
   const generatedEmployers =
     extractEmployers(generatedResume);
 
+  const originalSkills =
+    extractSkills(originalResume);
+
+  const generatedSkills =
+    extractSkills(generatedResume);
+
   const report = {
     addedCertifications: compareEntities(
       originalCerts,
@@ -119,30 +175,36 @@ function main() {
     addedEmployers: compareEntities(
       originalEmployers,
       generatedEmployers
+    ),
+
+    addedSkills: compareEntities(
+      originalSkills,
+      generatedSkills
     )
   };
 
-  report.riskLevel = calculateRisk(report);
+  report.riskLevel =
+    calculateRisk(report);
 
-const reportPath =
-  "output/reports/validation-report.json";
+  const reportPath =
+    "output/reports/validation-report.json";
 
-fs.writeFileSync(
-  reportPath,
-  JSON.stringify(report, null, 2),
-  "utf8"
-);
+  fs.writeFileSync(
+    reportPath,
+    JSON.stringify(report, null, 2),
+    "utf8"
+  );
 
-console.log(
-  "\nValidation report saved:"
-);
+  console.log(
+    "\nValidation report saved:"
+  );
 
-console.log(reportPath);
+  console.log(reportPath);
 
-console.log(
-  "\n" +
-  JSON.stringify(report, null, 2)
-);
+  console.log(
+    "\n" +
+    JSON.stringify(report, null, 2)
+  );
 }
 
 main();
