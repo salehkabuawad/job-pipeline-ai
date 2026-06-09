@@ -124,9 +124,25 @@ function main() {
 
   report.riskLevel = calculateRisk(report);
 
-  console.log(
-    JSON.stringify(report, null, 2)
-  );
+const reportPath =
+  "output/reports/validation-report.json";
+
+fs.writeFileSync(
+  reportPath,
+  JSON.stringify(report, null, 2),
+  "utf8"
+);
+
+console.log(
+  "\nValidation report saved:"
+);
+
+console.log(reportPath);
+
+console.log(
+  "\n" +
+  JSON.stringify(report, null, 2)
+);
 }
 
 main();
