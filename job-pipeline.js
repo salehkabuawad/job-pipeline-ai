@@ -110,6 +110,7 @@ function deduplicateAndFilter(jobs, seenIds) {
 async function scoreAndTailor(job) {
   const prompt = `You are a resume tailoring assistant for Saleh Abuawad.
 
+
 RESUME:
 ${RESUME_SUMMARY}
 
@@ -186,6 +187,34 @@ Respond ONLY with a valid JSON object. No markdown, no backticks.
   }
 }
 
+async function scoreAndTailorWithRetry(job, maxAttempts = 3) {
+  let lastError;
+
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      console.log("  Claude attempt " + attempt + "/" + maxAttempts);
+
+      return await scoreAndTailor(job);
+
+    } catch (err) {
+      lastError = err;
+
+      console.log(
+        "  Claude attempt " +
+        attempt +
+        " failed: " +
+        err.message
+      );
+
+      if (attempt < maxAttempts) {
+        await sleep(2000);
+      }
+    }
+  }
+
+  throw lastError;
+}
+
 async function main() {
   console.log("\n=== Sal Job Pipeline Starting ===\n");
   const seenIds = loadSeen();
@@ -206,7 +235,7 @@ async function main() {
     const job = newJobs[i];
     console.log("[" + (i+1) + "/" + newJobs.length + "] " + (job.title || "Unknown") + " @ " + (job.companyName || "Unknown"));
     try {
-      const scored = await scoreAndTailor(job);
+      const scored = await scoreAndTailorWithRetry(job);
       if (!scored.include) { console.log("  Score " + scored.score + "% - skipping"); continue; }
       console.log("  Score " + scored.score + "% - included");
       dashboardJobs.push({
