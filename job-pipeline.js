@@ -6,6 +6,10 @@ const {
 } = require("./validators/job-score-validator");
 
 const {
+  getAllJobs,
+} = require("./sources");
+
+const {
   loadSeen,
   saveSeen,
   loadResults,
@@ -212,7 +216,9 @@ async function main() {
 const seenIds = loadSeen(SEEN_FILE);
 const existingResults = loadResults(RESULTS_FILE);
 
-  const rawJobs = await scrapeLinkedIn();
+const rawJobs =
+  await getAllJobs();
+
   const { jobs: newJobs, newIds } = deduplicateAndFilter(rawJobs, seenIds);
 
   if (newJobs.length === 0) {
