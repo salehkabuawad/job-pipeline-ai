@@ -3,6 +3,10 @@ const APIFY_TOKEN = process.env.APIFY_TOKEN;
 const LINKEDIN_SEARCHES = [
   "https://www.linkedin.com/jobs/search/?keywords=Senior+Systems+Analyst&location=United+States&f_TPR=r604800",
   "https://www.linkedin.com/jobs/search/?keywords=Senior+Business+Systems+Analyst&location=United+States&f_TPR=r604800",
+  "https://www.linkedin.com/jobs/search/?keywords=Business+Analyst&location=United+States&f_TPR=r604800",
+  "https://www.linkedin.com/jobs/search/?keywords=Systems+Analyst&location=United+States&f_TPR=r604800",
+  "https://www.linkedin.com/jobs/search/?keywords=ServiceNow+Business+Analyst&location=United+States&f_TPR=r604800",
+  "https://www.linkedin.com/jobs/search/?keywords=PeopleSoft+Business+Analyst&location=United+States&f_TPR=r604800"
 ];
 
 const sleep = (ms) =>
@@ -21,7 +25,7 @@ async function getLinkedInJobs() {
       },
       body: JSON.stringify({
         urls: LINKEDIN_SEARCHES,
-        count: 20,
+        count: 50,
         scrapeCompany: true,
       }),
     }

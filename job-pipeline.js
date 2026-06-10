@@ -6,6 +6,10 @@ const {
 } = require("./validators/job-score-validator");
 
 const {
+  createFingerprint
+} = require("./lib/job-fingerprint");
+
+const {
   getAllJobs,
 } = require("./sources");
 
@@ -57,6 +61,18 @@ const LINKEDIN_SEARCHES = [
   "https://www.linkedin.com/jobs/search/?keywords=Senior+Business+Systems+Analyst&location=United+States&f_TPR=r604800",
 ];
 
+const EXCLUDE = [
+  "intern",
+  "internship",
+  "junior",
+  "entry level",
+  "help desk",
+  "desktop support",
+  "technician",
+  "tech analyst i",
+  "technical analyst i"
+];
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function scrapeLinkedIn() {
@@ -82,20 +98,53 @@ async function scrapeLinkedIn() {
   return items;
 }
 
-function deduplicateAndFilter(jobs, seenIds) {
-  const EXCLUDE = ["intern", "junior", "entry level", "part-time"];
+function deduplicateAndFilter(jobs, seenFingerprints) {
   const out = [];
-  const newIds = [];
+  const newFingerprints = [];
+
   for (const job of jobs) {
-    const id = String(job.id || job.jobId || Math.random());
-    if (seenIds.includes(id)) continue;
-    const title = (job.title || "").toLowerCase();
-    if (EXCLUDE.some((w) => title.includes(w))) continue;
-    out.push({ ...job, _id: id });
-    newIds.push(id);
+    const fingerprint =
+      createFingerprint(job);
+
+    if (
+      seenFingerprints.includes(
+        fingerprint
+      )
+    ) {
+      continue;
+    }
+
+    const title =
+      (job.title || "")
+        .toLowerCase();
+
+    if (
+      EXCLUDE.some((w) =>
+        title.includes(w)
+      )
+    ) {
+      continue;
+    }
+
+    out.push({
+      ...job,
+      _id: fingerprint
+    });
+
+    newFingerprints.push(
+      fingerprint
+    );
   }
-  console.log(out.length + " new unique jobs after filtering");
-  return { jobs: out, newIds };
+
+  console.log(
+    out.length +
+    " new unique jobs after filtering"
+  );
+
+  return {
+    jobs: out,
+    newIds: newFingerprints
+  };
 }
 
 async function scoreAndTailor(job) {
