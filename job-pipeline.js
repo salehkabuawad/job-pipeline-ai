@@ -125,6 +125,8 @@ function deduplicateAndFilter(jobs, seenFingerprints) {
   const out = [];
   const newFingerprints = [];
 
+  let duplicatesSkipped = 0;
+
   for (const job of jobs) {
     const fingerprint =
       createFingerprint(job);
@@ -132,8 +134,20 @@ function deduplicateAndFilter(jobs, seenFingerprints) {
     if (
       seenFingerprints.includes(
         fingerprint
+      ) ||
+      newFingerprints.includes(
+        fingerprint
       )
     ) {
+      duplicatesSkipped++;
+
+      console.log(
+        "Duplicate skipped:",
+        job.title,
+        "@",
+        job.companyName
+      );
+
       continue;
     }
 
@@ -160,13 +174,19 @@ function deduplicateAndFilter(jobs, seenFingerprints) {
   }
 
   console.log(
+    duplicatesSkipped +
+    " duplicates skipped"
+  );
+
+  console.log(
     out.length +
     " new unique jobs after filtering"
   );
 
   return {
     jobs: out,
-    newIds: newFingerprints
+    newIds: newFingerprints,
+    duplicatesSkipped
   };
 }
 
@@ -294,7 +314,7 @@ const cache =
 const rawJobs =
   await getAllJobs();
 
-  const { jobs: newJobs, newIds } = deduplicateAndFilter(rawJobs, seenIds);
+  const { jobs: newJobs, newIds, duplicatesSkipped } = deduplicateAndFilter(rawJobs, seenIds);
 
   if (newJobs.length === 0) {
     console.log("No new jobs found this run.");
@@ -308,6 +328,7 @@ const metrics = {
   runDate: new Date().toISOString(),
   jobsScraped: rawJobs.length,
   jobsAfterFiltering: newJobs.length,
+  duplicatesSkipped: 0,
   jobsIncluded: 0,
   jobsSkipped: 0,
   averageScore: 0,
@@ -316,6 +337,8 @@ const metrics = {
   validationFailures: 0,
   claudeFailures: 0
 };
+
+metrics.duplicatesSkipped = duplicatesSkipped;
 
   for (let i = 0; i < newJobs.length; i++) {
     const job = newJobs[i];
