@@ -91,10 +91,18 @@ export function updateJobCrm(
   const updated: string[] = [];
   for (const key of CRM_KEYS) {
     if (fields[key] !== undefined) {
-      (record as JobCrmFields)[key] = fields[key];
       updated.push(key);
     }
   }
+  Object.assign(
+    record,
+    Object.fromEntries(
+      CRM_KEYS.filter((k) => fields[k] !== undefined).map((k) => [
+        k,
+        fields[k]
+      ])
+    )
+  );
 
   if (!updated.length) {
     return { ok: false, error: "No CRM fields provided" };
