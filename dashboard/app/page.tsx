@@ -22,6 +22,7 @@ import { AutoRefresh } from "@/components/auto-refresh";
 import { StatusDistribution } from "@/components/charts/status-distribution";
 import { ScoreDistribution } from "@/components/charts/score-distribution";
 import { CrmWidgets } from "@/components/crm-widgets";
+import { ApplicationHealthCard } from "@/components/application-health-card";
 import {
   readJobRecords,
   readMetrics,
@@ -103,6 +104,10 @@ export default function DashboardPage() {
         />
         <StatCard label="Jobs Scored" value={jobsScored} icon={Gauge} />
         <StatCard label="Last Run" value={runtime} icon={Clock} />
+      </div>
+
+      <div className="mt-4">
+        <ApplicationHealthCard />
       </div>
 
       <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2">

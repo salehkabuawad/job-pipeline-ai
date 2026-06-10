@@ -12,6 +12,45 @@ const {
 );
 
 const {
+  generateApplicationQueue
+} = require(
+  "./lib/application-queue"
+);
+
+const {
+  generateApplicationPacket
+} = require(
+  "./lib/application-generator"
+);
+
+const {
+  generateTailoredResume
+} = require(
+  "./lib/resume-generator"
+);
+
+const {
+  generateCoverLetter
+} = require(
+  "./lib/cover-letter-generator"
+);
+
+const {
+  generateResumeDocx
+} = require(
+  "./lib/docx-generator"
+);
+
+const {
+  loadDatabase,
+  getJob,
+  saveJob,
+  updateJobStatus
+} = require(
+  "./lib/job-database"
+);
+
+const {
   loadCache,
   saveCache
 } = require("./lib/job-cache");
@@ -35,6 +74,7 @@ const {
 const APIFY_TOKEN = process.env.APIFY_TOKEN;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
 const OUTPUT_DIR = process.env.OUTPUT_DIR || "./output";
+const APPLICATIONS_DIR = path.join(OUTPUT_DIR, "applications");
 const SEEN_FILE = path.join(OUTPUT_DIR, "seen-jobs.json");
 const RESULTS_FILE = path.join(OUTPUT_DIR, "pipeline-results.json");
 const METRICS_FILE = path.join(OUTPUT_DIR, "pipeline-metrics.json");
@@ -190,6 +230,52 @@ function deduplicateAndFilter(jobs, seenFingerprints) {
   };
 }
 
+const REQUEST_TIMEOUT_MS =
+  Number(process.env.REQUEST_TIMEOUT_MS) || 60000;
+
+const BACKOFF_MS = [5000, 15000, 30000, 60000];
+
+class ClaudeError extends Error {
+  constructor(message, type, retryAfterMs) {
+    super(message);
+    this.name = "ClaudeError";
+    this.type = type;
+    this.retryAfterMs = retryAfterMs;
+  }
+}
+
+function repairAndParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch {}
+
+  const cleaned = (text || "")
+    .trim()
+    .replace(/^```(?:json)?\s*/i, "")
+    .replace(/\s*```$/i, "")
+    .trim();
+
+  try {
+    return JSON.parse(cleaned);
+  } catch {}
+
+  const first = cleaned.indexOf("{");
+  const last = cleaned.lastIndexOf("}");
+
+  if (first !== -1 && last > first) {
+    try {
+      return JSON.parse(
+        cleaned.slice(first, last + 1)
+      );
+    } catch {}
+  }
+
+  throw new ClaudeError(
+    "Could not parse Claude response",
+    "malformed_json"
+  );
+}
+
 async function scoreAndTailor(job) {
   const prompt = `You are a resume tailoring assistant for Saleh Abuawad.
 
@@ -203,11 +289,43 @@ Company: ${job.companyName || ""}
 Location: ${job.location || ""}
 Description: ${(job.descriptionText || "").slice(0, 3000)}
 
+SCORING RUBRIC:
+
+90-100:
+Exceptional match.
+Direct Senior Systems Analyst / Senior Business Systems Analyst role.
+Strong alignment with resume experience.
+Preferred industries include government, defense, enterprise systems, ERP, financial systems, ServiceNow, PeopleSoft, data analysis, process improvement.
+
+80-89:
+Strong match.
+Most requirements align.
+Minor skill gaps acceptable.
+
+70-79:
+Decent match.
+Transferable skills exist.
+Several gaps present.
+
+60-69:
+Weak match.
+Significant skill or domain gaps.
+
+Below 60:
+Poor fit.
+Should generally be excluded.
+
+Additional rules:
+- Do not inflate scores.
+- Average jobs should score 65-80.
+- Only top opportunities should exceed 90.
+- Be conservative.
+
 Respond ONLY with a valid JSON object. No markdown, no backticks.
 
 {
   "score": <integer 0-100>,
-  "include": <true if score >= 70>,
+  "include": <true if score >= 75>,
   "title": "<job title>",
   "company": "<company name>",
   "location": "<location>",
@@ -221,23 +339,71 @@ Respond ONLY with a valid JSON object. No markdown, no backticks.
   "emailBody": "<personalized 4-paragraph outreach email as Sal, ~250 words>"
 }`;
 
-  const res = await fetch("https://api.anthropic.com/v1/messages", {
-    method: "POST",
-    headers: {
-      "x-api-key": ANTHROPIC_KEY,
-      "anthropic-version": "2023-06-01",
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({
-      model: "claude-sonnet-4-20250514",
-      max_tokens: 2000,
-      messages: [{ role: "user", content: prompt }],
-    }),
-  });
-  const data = await res.json();
-  const text = data.content?.[0]?.text || "";
+  let res;
   try {
-  const parsed = JSON.parse(text);
+    res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "x-api-key": ANTHROPIC_KEY,
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        model: "claude-sonnet-4-20250514",
+        max_tokens: 2000,
+        messages: [{ role: "user", content: prompt }],
+      }),
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    });
+  } catch (err) {
+    if (
+      err.name === "TimeoutError" ||
+      err.name === "AbortError"
+    ) {
+      throw new ClaudeError(
+        "Request timed out after " +
+          REQUEST_TIMEOUT_MS +
+          "ms",
+        "timeout"
+      );
+    }
+
+    throw new ClaudeError(
+      "Network failure: " + err.message,
+      "network"
+    );
+  }
+
+  if (res.status === 429) {
+    const retryAfter = res.headers.get("retry-after");
+
+    throw new ClaudeError(
+      "Rate limited (429)",
+      "rate_limit",
+      retryAfter ? Number(retryAfter) * 1000 : undefined
+    );
+  }
+
+  if (!res.ok) {
+    throw new ClaudeError(
+      "HTTP error (" + res.status + ")",
+      "server"
+    );
+  }
+
+  let data;
+  try {
+    data = await res.json();
+  } catch (err) {
+    throw new ClaudeError(
+      "Failed to read response body: " + err.message,
+      "network"
+    );
+  }
+
+  const text = data.content?.[0]?.text || "";
+
+  const parsed = repairAndParse(text);
 
   const validation = validateClaudeResponse(parsed);
 
@@ -249,31 +415,12 @@ Respond ONLY with a valid JSON object. No markdown, no backticks.
   }
 
   return parsed;
-}
-  catch {
-    const match = text.match(/\{[\s\S]*\}/);
-  if (match) {
-  const parsed = JSON.parse(match[0]);
-
-  const validation = validateClaudeResponse(parsed);
-
-  if (!validation.valid) {
-    throw new Error(
-      "Claude response validation failed: " +
-      validation.errors.join(", ")
-    );
-  }
-
-  return parsed;
-}
-    throw new Error("Could not parse Claude response");
-  }
 }
 
 async function scoreAndTailorWithRetry(
   job,
   metrics,
-  maxAttempts = 3
+  maxAttempts = BACKOFF_MS.length + 1
 ) {
   let lastError;
 
@@ -286,16 +433,39 @@ async function scoreAndTailorWithRetry(
     } catch (err) {
       lastError = err;
 
+      const type = err.type || "unknown";
+
       console.log(
         "  Claude attempt " +
         attempt +
-        " failed: " +
+        " failed [" + type + "]: " +
         err.message
       );
 
+      if (type === "rate_limit") metrics.rateLimitHits++;
+      else if (type === "timeout") metrics.timeouts++;
+      else if (type === "network") metrics.networkFailures++;
+      else if (type === "malformed_json") metrics.parseFailures++;
+
       if (attempt < maxAttempts) {
-       metrics.claudeRetries++;   
-       await sleep(2000);
+        metrics.claudeRetries++;
+
+        const scheduled =
+          BACKOFF_MS[attempt - 1] ||
+          BACKOFF_MS[BACKOFF_MS.length - 1];
+
+        const wait =
+          type === "rate_limit" && err.retryAfterMs
+            ? Math.max(err.retryAfterMs, scheduled)
+            : scheduled;
+
+        console.log(
+          "  Waiting " +
+          Math.round(wait / 1000) +
+          "s before retry..."
+        );
+
+        await sleep(wait);
       }
     }
   }
@@ -310,6 +480,8 @@ const existingResults = loadResults(RESULTS_FILE);
 
 const cache =
   loadCache(CACHE_FILE);
+
+loadDatabase();
 
 const rawJobs =
   await getAllJobs();
@@ -335,7 +507,15 @@ const metrics = {
 
   claudeRetries: 0,
   validationFailures: 0,
-  claudeFailures: 0
+  claudeFailures: 0,
+
+  rateLimitHits: 0,
+  timeouts: 0,
+  networkFailures: 0,
+  parseFailures: 0,
+
+  cacheHits: 0,
+  cacheMisses: 0
 };
 
 metrics.duplicatesSkipped = duplicatesSkipped;
@@ -349,13 +529,22 @@ const fingerprint =
 
 let scored;
 
-if (cache[fingerprint]) {
+const existingRecord = getJob(fingerprint);
+
+if (existingRecord && existingRecord.metadata) {
+  metrics.cacheHits++;
+
+  console.log("  Cache hit:");
   console.log(
-    "  Using cached score"
+    "  " +
+    existingRecord.title +
+    " @ " +
+    existingRecord.company
   );
 
-  scored =
-    cache[fingerprint];
+  scored = existingRecord.metadata;
+
+  saveJob({ fingerprint });
 } else {
   scored =
     await scoreAndTailorWithRetry(
@@ -363,9 +552,27 @@ if (cache[fingerprint]) {
       metrics
     );
 
-  cache[fingerprint] =
-    scored;
-}  
+  metrics.cacheMisses++;
+
+  saveJob({
+    fingerprint,
+    title: scored.title || job.title,
+    company:
+      scored.company || job.companyName,
+    score: scored.score,
+    include: scored.include,
+    status: "new",
+    metadata: scored
+  });
+
+  console.log("  New job analyzed:");
+  console.log(
+    "  " +
+    (scored.title || job.title) +
+    " @ " +
+    (scored.company || job.companyName)
+  );
+}
     if (!scored.include) {
       metrics.jobsSkipped++;
       console.log("  Score " + scored.score + "% - skipping");
@@ -398,7 +605,7 @@ if (cache[fingerprint]) {
       dashboardJobs.push(dashboardJob);
 
       const companyDir = path.join(
-        OUTPUT_DIR,
+        APPLICATIONS_DIR,
         safeName(dashboardJob.company)
       );
 
@@ -406,9 +613,86 @@ if (cache[fingerprint]) {
         recursive: true
       });
 
-      await generateRecruiterInfo(
-        dashboardJob,
-        companyDir
+      const summaryMd = path.join(companyDir, "summary.md");
+      const recruiterMd = path.join(companyDir, "recruiter-info.md");
+      const coverLetterTxt = path.join(companyDir, "cover-letter.txt");
+      const resumeMd = path.join(companyDir, "tailored-resume.md");
+      const resumeDocx = path.join(companyDir, "tailored-resume.docx");
+
+      const packetComplete = [
+        summaryMd,
+        recruiterMd,
+        coverLetterTxt,
+        resumeMd,
+        resumeDocx
+      ].every(f => fs.existsSync(f));
+
+      if (packetComplete) {
+        console.log(
+          "Application packet already exists:"
+        );
+        console.log(dashboardJob.company);
+      } else {
+        if (!fs.existsSync(summaryMd)) {
+          generateApplicationPacket(
+            dashboardJob,
+            APPLICATIONS_DIR
+          );
+        }
+
+        if (!fs.existsSync(recruiterMd)) {
+          await generateRecruiterInfo(
+            dashboardJob,
+            companyDir
+          );
+
+          saveJob({
+            fingerprint,
+            recruiterGenerated: true
+          });
+        }
+
+        if (!fs.existsSync(coverLetterTxt)) {
+          await generateCoverLetter(
+            dashboardJob,
+            companyDir,
+            ANTHROPIC_KEY,
+            RESUME_SUMMARY
+          );
+
+          saveJob({
+            fingerprint,
+            coverLetterGenerated: true
+          });
+        }
+
+        if (!fs.existsSync(resumeMd)) {
+          await generateTailoredResume(
+            dashboardJob,
+            companyDir,
+            ANTHROPIC_KEY,
+            RESUME_SUMMARY
+          );
+
+          saveJob({
+            fingerprint,
+            resumeGenerated: true
+          });
+        }
+
+        if (!fs.existsSync(resumeDocx)) {
+          await generateResumeDocx(resumeMd);
+        }
+
+        console.log(
+          "Generated application packet:"
+        );
+        console.log(dashboardJob.company);
+      }
+
+      updateJobStatus(
+        fingerprint,
+        "packet-generated"
       );
 
 } catch (err) {
@@ -447,6 +731,8 @@ saveCache(
 
 console.log("Saved metrics to " + METRICS_FILE);
 saveSeen(SEEN_FILE, [...seenIds, ...newIds]);
+
+generateApplicationQueue(allResults, OUTPUT_DIR);
 
   console.log("\n=== Complete ===");
   console.log("New matches: " + dashboardJobs.length);
