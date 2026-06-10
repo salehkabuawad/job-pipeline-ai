@@ -6,6 +6,11 @@ const {
 } = require("./validators/job-score-validator");
 
 const {
+  loadCache,
+  saveCache
+} = require("./lib/job-cache");
+
+const {
   createFingerprint
 } = require("./lib/job-fingerprint");
 
@@ -27,6 +32,11 @@ const OUTPUT_DIR = process.env.OUTPUT_DIR || "./output";
 const SEEN_FILE = path.join(OUTPUT_DIR, "seen-jobs.json");
 const RESULTS_FILE = path.join(OUTPUT_DIR, "pipeline-results.json");
 const METRICS_FILE = path.join(OUTPUT_DIR, "pipeline-metrics.json");
+
+const CACHE_FILE = path.join(
+  OUTPUT_DIR,
+  "job-cache.json"
+);
 
 const RESUME_SUMMARY = `
 Saleh Abuawad — Senior Systems Analyst / Senior Business Systems Analyst
@@ -265,6 +275,9 @@ async function main() {
 const seenIds = loadSeen(SEEN_FILE);
 const existingResults = loadResults(RESULTS_FILE);
 
+const cache =
+  loadCache(CACHE_FILE);
+
 const rawJobs =
   await getAllJobs();
 
@@ -295,8 +308,28 @@ const metrics = {
     const job = newJobs[i];
     console.log("[" + (i+1) + "/" + newJobs.length + "] " + (job.title || "Unknown") + " @ " + (job.companyName || "Unknown"));
     try {
-      const scored = await scoreAndTailorWithRetry(job);
-  
+const fingerprint =
+  createFingerprint(job);
+
+let scored;
+
+if (cache[fingerprint]) {
+  console.log(
+    "  Using cached score"
+  );
+
+  scored =
+    cache[fingerprint];
+} else {
+  scored =
+    await scoreAndTailorWithRetry(
+      job,
+      metrics
+    );
+
+  cache[fingerprint] =
+    scored;
+}  
     if (!scored.include) {
       metrics.jobsSkipped++;
       console.log("  Score " + scored.score + "% - skipping");
@@ -353,6 +386,11 @@ const allResults = [...existingResults, ...dashboardJobs]
 saveResults(RESULTS_FILE, allResults);
 
 saveJson(METRICS_FILE, metrics);
+
+saveCache(
+  CACHE_FILE,
+  cache
+);
 
 console.log("Saved metrics to " + METRICS_FILE);
 saveSeen(SEEN_FILE, [...seenIds, ...newIds]);
