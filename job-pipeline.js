@@ -6,6 +6,12 @@ const {
 } = require("./validators/job-score-validator");
 
 const {
+  generateRecruiterInfo
+} = require(
+  "./lib/recruiter-finder"
+);
+
+const {
   loadCache,
   saveCache
 } = require("./lib/job-cache");
@@ -84,6 +90,13 @@ const EXCLUDE = [
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function safeName(name) {
+  return (name || "unknown")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "-")
+    .replace(/-+/g, "-");
+}
 
 async function scrapeLinkedIn() {
   console.log("Starting Apify LinkedIn scrape...");
@@ -337,7 +350,8 @@ if (cache[fingerprint]) {
     }
       console.log("  Score " + scored.score + "% - included");
       metrics.jobsIncluded++;
-      dashboardJobs.push({
+
+      const dashboardJob = {
         id: "job-" + Date.now() + "-" + Math.random().toString(36).substr(2,6),
         status: "pending",
         score: scored.score,
@@ -356,7 +370,23 @@ if (cache[fingerprint]) {
         emailBody: scored.emailBody,
         scrapedAt: new Date().toISOString(),
         notes: ""
+      };
+
+      dashboardJobs.push(dashboardJob);
+
+      const companyDir = path.join(
+        OUTPUT_DIR,
+        safeName(dashboardJob.company)
+      );
+
+      fs.mkdirSync(companyDir, {
+        recursive: true
       });
+
+      await generateRecruiterInfo(
+        dashboardJob,
+        companyDir
+      );
 
 } catch (err) {
   metrics.claudeFailures++;
